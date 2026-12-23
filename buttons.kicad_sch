@@ -1,0 +1,4846 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "cc79e90a-8a25-424d-8c6d-b27615d221a1")
+	(paper "A4")
+	(title_block
+		(title "Edugen_V1")
+		(date "2026-12-22")
+		(rev "1.00")
+		(company "github.com/flkornel")
+	)
+	(lib_symbols
+		(symbol "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "S"
+				(at -16.002 -5.334 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "TS16-1212-75-BK-260-SMT-TR"
+				(at -16.002 -1.524 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
+				(at 8.382 -13.716 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+				(at 8.382 -13.716 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
+				(at 8.382 -13.716 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+				(at 8.382 -13.716 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "Same Sky"
+				(at 0.508 9.652 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
+				(at 0.508 5.588 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
+				(at 8.382 -13.716 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "PARTREV" "1.01"
+				(at 0.254 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
+				(at 8.382 -13.716 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "STANDARD" "Manufacturer Recommendations"
+				(at 8.382 -13.716 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "TS16-1212-75-BK-260-SMT-TR_0_0"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -5.08 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 0) (xy 2.794 2.1336)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 0)
+					(radius 0.3302)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 0) (xy 2.921 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 2.54)
+					(hide yes)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 0 0)
+					(length 2.54)
+					(hide yes)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 204.47 119.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1290287c-5fb2-42c1-8eb8-dbd6ce3e0fa1")
+	)
+	(junction
+		(at 114.3 138.43)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "12ff1b83-db0e-4c95-bea1-1d562abbe554")
+	)
+	(junction
+		(at 191.77 119.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3ee2dd6f-5cd4-4d6c-bd4e-fa88c5e9f167")
+	)
+	(junction
+		(at 204.47 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4ecaef2f-c895-42c5-bc15-6ecd3c51d460")
+	)
+	(junction
+		(at 127 107.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "50c17e66-35ca-45a9-9f05-156855d02652")
+	)
+	(junction
+		(at 114.3 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8f7687f3-5032-4e48-bddf-8964603b74de")
+	)
+	(junction
+		(at 101.6 138.43)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "90051300-b02f-4f00-a89b-1a5ef7e935af")
+	)
+	(junction
+		(at 191.77 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "998dafad-e284-4c39-b992-d096c073ef42")
+	)
+	(junction
+		(at 101.6 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a618e541-5e83-44f5-887e-f7535372c0cd")
+	)
+	(junction
+		(at 127 138.43)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b61911f1-8729-4c82-8f80-bf6120325850")
+	)
+	(junction
+		(at 217.17 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bfa9ea64-b0fa-44d8-94e6-b32eb2d8fd29")
+	)
+	(junction
+		(at 217.17 119.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dc9c3694-61b4-45ab-9c87-fd171f762207")
+	)
+	(junction
+		(at 114.3 107.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e9228e0a-de62-44dd-9c9e-63046e716e10")
+	)
+	(junction
+		(at 127 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f2471275-a708-40c2-a41d-6d7bdd9b8616")
+	)
+	(junction
+		(at 101.6 107.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fada7b51-c77c-4d1a-a630-a32cfedbd3ad")
+	)
+	(wire
+		(pts
+			(xy 139.7 123.19) (xy 139.7 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04e0a086-d55d-4ebf-8396-f88701639ae5")
+	)
+	(wire
+		(pts
+			(xy 127 59.69) (xy 127 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ed176f4-4e71-49d7-a090-a5b03ee9bc63")
+	)
+	(wire
+		(pts
+			(xy 114.3 123.19) (xy 114.3 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2057a563-b710-4669-9972-b8faf56cec19")
+	)
+	(wire
+		(pts
+			(xy 77.47 107.95) (xy 101.6 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "262e2c56-e9b8-4476-b163-73cf9a03549e")
+	)
+	(wire
+		(pts
+			(xy 114.3 92.71) (xy 114.3 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2708e95c-30dc-468b-8137-46b003027a1f")
+	)
+	(wire
+		(pts
+			(xy 127 138.43) (xy 139.7 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32c4e7f3-5e01-4e29-9c24-6a40d6b943b7")
+	)
+	(wire
+		(pts
+			(xy 127 74.93) (xy 139.7 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "384954a4-eac4-4695-b9f0-06be687ddfb9")
+	)
+	(wire
+		(pts
+			(xy 139.7 92.71) (xy 139.7 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3afec692-1a10-4b9e-b91a-ffa5238e0331")
+	)
+	(wire
+		(pts
+			(xy 101.6 92.71) (xy 101.6 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41e36053-e053-4550-be08-dd93721b168c")
+	)
+	(wire
+		(pts
+			(xy 77.47 138.43) (xy 101.6 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45342140-45d2-4423-a552-b393084d31ce")
+	)
+	(wire
+		(pts
+			(xy 217.17 119.38) (xy 229.87 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46dc906d-0e04-402a-bed9-312e7abcca6d")
+	)
+	(wire
+		(pts
+			(xy 229.87 73.66) (xy 229.87 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4da1ddbb-a11f-4d99-878c-b6295b9de266")
+	)
+	(wire
+		(pts
+			(xy 114.3 107.95) (xy 127 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51199e92-8c6a-4f7c-85e3-4073a6f388d3")
+	)
+	(wire
+		(pts
+			(xy 101.6 107.95) (xy 114.3 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51d34691-4306-4574-9270-a88c2723a5a6")
+	)
+	(wire
+		(pts
+			(xy 167.64 88.9) (xy 191.77 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53f3c3c2-7241-4bd0-b89f-9397e60c019e")
+	)
+	(wire
+		(pts
+			(xy 191.77 119.38) (xy 204.47 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c4062ce-5522-45df-82aa-026806a1f00e")
+	)
+	(wire
+		(pts
+			(xy 127 107.95) (xy 139.7 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "602ff014-5d03-435c-a4ef-dfe409b9f537")
+	)
+	(wire
+		(pts
+			(xy 101.6 138.43) (xy 114.3 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60adf2f9-10cb-49fa-95ce-c443acb1cb89")
+	)
+	(wire
+		(pts
+			(xy 114.3 138.43) (xy 127 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60cb985d-be72-44e1-a898-ebec656a4515")
+	)
+	(wire
+		(pts
+			(xy 217.17 73.66) (xy 217.17 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "669920ff-ac04-4880-8aae-5891a34aeec0")
+	)
+	(wire
+		(pts
+			(xy 127 92.71) (xy 127 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a0e5d9b-5df8-4e09-95f0-21b914763765")
+	)
+	(wire
+		(pts
+			(xy 204.47 73.66) (xy 204.47 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f6f6cb4-1707-4036-ae0e-26335af68130")
+	)
+	(wire
+		(pts
+			(xy 204.47 119.38) (xy 217.17 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7235c581-aca6-4a4d-bbdf-aa6584cebcd0")
+	)
+	(wire
+		(pts
+			(xy 191.77 73.66) (xy 191.77 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84795fe7-4f5d-48a8-ba1f-d12788c49f3d")
+	)
+	(wire
+		(pts
+			(xy 217.17 104.14) (xy 217.17 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f1a72c1-dd6d-4703-a7ef-18d2bdef344a")
+	)
+	(wire
+		(pts
+			(xy 127 123.19) (xy 127 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cf4c078-88cd-4311-9f40-2747736ddf1a")
+	)
+	(wire
+		(pts
+			(xy 77.47 74.93) (xy 101.6 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d0a4e1e-b887-4ff9-902b-9ce315b92255")
+	)
+	(wire
+		(pts
+			(xy 191.77 88.9) (xy 204.47 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e50ce2b-bb64-4877-9ac7-4298abf21133")
+	)
+	(wire
+		(pts
+			(xy 167.64 119.38) (xy 191.77 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0dc47e2-1147-4619-90c9-fef064796aaa")
+	)
+	(wire
+		(pts
+			(xy 229.87 104.14) (xy 229.87 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a50f2742-a3af-4e18-9ae3-9a4be2f49e08")
+	)
+	(wire
+		(pts
+			(xy 101.6 123.19) (xy 101.6 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab1ad6a6-fea0-4ad4-8a0b-82334f98d078")
+	)
+	(wire
+		(pts
+			(xy 114.3 74.93) (xy 127 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b625395c-7a3d-4381-9ec3-7f65aaa12c0e")
+	)
+	(wire
+		(pts
+			(xy 139.7 59.69) (xy 139.7 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bff5c644-3c2c-4a2e-839b-36fb8b38c380")
+	)
+	(wire
+		(pts
+			(xy 114.3 59.69) (xy 114.3 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c39149a6-de9a-4cb8-9ea3-966d4a384ea6")
+	)
+	(wire
+		(pts
+			(xy 217.17 88.9) (xy 229.87 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d152b85c-ab43-452a-8ac3-1efaf69cb365")
+	)
+	(wire
+		(pts
+			(xy 101.6 59.69) (xy 101.6 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4bd4705-5cf1-4c06-bdf7-cb0437e54cd9")
+	)
+	(wire
+		(pts
+			(xy 101.6 74.93) (xy 114.3 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d901b35e-619c-4b15-a88b-0debd08cacb4")
+	)
+	(wire
+		(pts
+			(xy 204.47 104.14) (xy 204.47 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9284e70-e957-45eb-a04c-23d8449610ff")
+	)
+	(wire
+		(pts
+			(xy 204.47 88.9) (xy 217.17 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da0c89f6-eeb2-4a33-808a-f882c3151a81")
+	)
+	(wire
+		(pts
+			(xy 191.77 104.14) (xy 191.77 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef9adc0c-938c-4819-9c94-85c0de11095e")
+	)
+	(global_label "MCU_PC1_BCOL2"
+		(shape input)
+		(at 204.47 68.58 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "066075fb-25a4-4e26-b19e-8981eb9e4d94")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 189.4063 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "MCU_PC0_BCOL1"
+		(shape input)
+		(at 191.77 71.12 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "06887f51-ca36-46e4-95fa-e8611d787883")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 176.7063 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "MCU_PC2_BCOL3"
+		(shape input)
+		(at 127 85.09 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "0a25ce1d-0b96-40cb-8ace-bbf276be2970")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 111.9363 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "MCU_PC1_BCOL2"
+		(shape input)
+		(at 204.47 99.06 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "0d318707-c7c1-467c-8b37-922d20811cce")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 189.4063 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SR1_QF_BROW3"
+		(shape input)
+		(at 77.47 138.43 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "17168963-71c5-4e34-a125-c3757258e214")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 63.4223 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SR1_QD_BROW1"
+		(shape input)
+		(at 77.47 74.93 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "1baf590f-e85f-453f-bd0f-e3a305f516d4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 63.2772 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "MCU_PC3_BCOL4"
+		(shape input)
+		(at 229.87 63.5 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "28223de2-1a36-4078-bf2d-97a1e8be6b78")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 214.8063 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "MCU_PC1_BCOL2"
+		(shape input)
+		(at 114.3 87.63 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "2e80c033-8082-448b-a919-42f69afeee3f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 99.2363 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "MCU_PC2_BCOL3"
+		(shape input)
+		(at 127 52.07 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "41f89b3f-9451-4b6c-a8a5-6c1c8a9cf9f3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 111.9363 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "MCU_PC2_BCOL3"
+		(shape input)
+		(at 217.17 96.52 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "42b03a81-0a21-4fe9-9b58-105974df98c9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 202.1063 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "MCU_PC0_BCOL1"
+		(shape input)
+		(at 101.6 57.15 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "4535c636-c6b6-41ec-9d3c-4aed84a51bda")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 86.5363 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "MCU_PC3_BCOL4"
+		(shape input)
+		(at 229.87 93.98 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "4da73051-a2d2-4238-8948-bf5667ed5a8d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 214.8063 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "MCU_PC2_BCOL3"
+		(shape input)
+		(at 217.17 66.04 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "4efd7a81-9212-4d74-bd45-71cbd34c58b2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 202.1063 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "MCU_PC0_BCOL1"
+		(shape input)
+		(at 101.6 90.17 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "5a7f63db-4b6b-4921-a12e-0048f62f452a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 86.5363 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SR1_QH_BROW5"
+		(shape input)
+		(at 167.64 119.38 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "613a9263-a6e0-4fd5-9bc6-c6305f1934b4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 153.3988 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "MCU_PC1_BCOL2"
+		(shape input)
+		(at 114.3 118.11 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "65c66f57-fc63-40df-aad2-ee3885c82307")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 99.2363 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "MCU_PC3_BCOL4"
+		(shape input)
+		(at 139.7 113.03 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "6fa2ea10-4471-4ad8-8a44-1e35c290dda1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 124.6363 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "MCU_PC1_BCOL2"
+		(shape input)
+		(at 114.3 54.61 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "744bbc0b-488d-4ef5-b15a-9459e4ec4f40")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 99.2363 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "MCU_PC0_BCOL1"
+		(shape input)
+		(at 101.6 120.65 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "8047f263-94ee-4211-ac5f-4879b7cce792")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 86.5363 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "MCU_PC0_BCOL1"
+		(shape input)
+		(at 191.77 101.6 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "8530a590-d5c7-42c6-87cf-9e09bf754ea1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 176.7063 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SR1_QG_BROW4"
+		(shape input)
+		(at 167.64 88.9 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "9d223cd7-4f7e-4b01-8e59-7b671c1c838d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 153.4472 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SR1_QE_BROW2"
+		(shape input)
+		(at 77.47 107.95 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "c5541a90-2360-41f7-acf9-97b6fe378312")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 63.374 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "MCU_PC2_BCOL3"
+		(shape input)
+		(at 127 115.57 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "f7510a6e-1796-420b-8035-749d3e04e7e0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 111.9363 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "MCU_PC3_BCOL4"
+		(shape input)
+		(at 139.7 82.55 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "fdd6357c-5740-45e7-ae82-897460843ba5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 124.6363 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "MCU_PC3_BCOL4"
+		(shape input)
+		(at 139.7 49.53 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "feb0b4d8-1e82-483a-a272-d1a5f71d526e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 124.6363 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(at 229.87 111.76 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0b7c9bdb-37df-40d3-b61d-40e25fc21025")
+		(property "Reference" "S320"
+			(at 231.394 112.014 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TS16-1212-75-BK-260-SMT-TR"
+			(at 224.79 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
+			(at 243.586 103.378 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 243.586 103.378 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
+			(at 243.586 103.378 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 243.586 103.378 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Same Sky"
+			(at 220.218 111.252 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
+			(at 224.282 111.252 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
+			(at 243.586 103.378 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "1.01"
+			(at 222.25 111.506 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
+			(at 243.586 103.378 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 243.586 103.378 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "3"
+			(uuid "6fda76d7-7e62-45ef-86a2-bae830b2e9ae")
+		)
+		(pin "2"
+			(uuid "81e10ffb-f7f1-4d8e-a299-94a88231d3b5")
+		)
+		(pin "4"
+			(uuid "6f5f2224-317e-4f9a-8e1a-27abb005fc21")
+		)
+		(pin "1"
+			(uuid "ef59b1ed-9618-4b69-bab3-22d1c35826d2")
+		)
+		(instances
+			(project "edugen_V1"
+				(path "/22bced49-899b-4f83-96f4-80c21de1b8fb"
+					(reference "S320")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(at 127 67.31 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "14ee8e98-fcff-4491-b1c0-012210f93ffd")
+		(property "Reference" "S307"
+			(at 128.524 67.564 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TS16-1212-75-BK-260-SMT-TR"
+			(at 121.92 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
+			(at 140.716 58.928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 140.716 58.928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
+			(at 140.716 58.928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 140.716 58.928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Same Sky"
+			(at 117.348 66.802 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
+			(at 121.412 66.802 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
+			(at 140.716 58.928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "1.01"
+			(at 119.38 67.056 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
+			(at 140.716 58.928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 140.716 58.928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "3"
+			(uuid "e008c2ff-e351-4c14-b4e9-e359a34d3254")
+		)
+		(pin "2"
+			(uuid "d654878a-e4a0-4d22-9b71-1e09eb762b05")
+		)
+		(pin "4"
+			(uuid "f74c2f47-8542-4a2d-aa79-6553984c8c79")
+		)
+		(pin "1"
+			(uuid "d74b6f6d-1bc8-4f41-ad8d-d1dec9b4be05")
+		)
+		(instances
+			(project "edugen_V1"
+				(path "/22bced49-899b-4f83-96f4-80c21de1b8fb"
+					(reference "S307")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(at 139.7 67.31 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "182ef092-ddab-4cd1-828c-b9eae05c484b")
+		(property "Reference" "S310"
+			(at 141.224 67.564 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TS16-1212-75-BK-260-SMT-TR"
+			(at 134.62 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
+			(at 153.416 58.928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 153.416 58.928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
+			(at 153.416 58.928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 153.416 58.928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Same Sky"
+			(at 130.048 66.802 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
+			(at 134.112 66.802 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
+			(at 153.416 58.928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "1.01"
+			(at 132.08 67.056 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
+			(at 153.416 58.928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 153.416 58.928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "3"
+			(uuid "dd906d4e-a46b-4e21-8646-20c69f7754a1")
+		)
+		(pin "2"
+			(uuid "5116bf49-135d-4f33-bf00-406ec66ffa3a")
+		)
+		(pin "4"
+			(uuid "37a9b6fe-d6c9-4eae-8754-1bc74433925c")
+		)
+		(pin "1"
+			(uuid "df68f38a-8b2d-4c33-8185-743bb42f217d")
+		)
+		(instances
+			(project "edugen_V1"
+				(path "/22bced49-899b-4f83-96f4-80c21de1b8fb"
+					(reference "S310")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(at 101.6 100.33 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1a7bc3a6-b332-42bc-9c22-bd32125d3739")
+		(property "Reference" "S302"
+			(at 103.124 100.584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TS16-1212-75-BK-260-SMT-TR"
+			(at 96.52 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
+			(at 115.316 91.948 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 115.316 91.948 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
+			(at 115.316 91.948 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 115.316 91.948 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Same Sky"
+			(at 91.948 99.822 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
+			(at 96.012 99.822 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
+			(at 115.316 91.948 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "1.01"
+			(at 93.98 100.076 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
+			(at 115.316 91.948 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 115.316 91.948 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "3"
+			(uuid "47ff5c18-5ea6-458d-b19a-6d6290ebbbad")
+		)
+		(pin "2"
+			(uuid "d45cf963-3c1d-4d4c-a715-cb07a51a97a6")
+		)
+		(pin "4"
+			(uuid "409e1561-d09e-4e85-b4ba-0fb549bd5765")
+		)
+		(pin "1"
+			(uuid "dc4130a2-6d97-46e4-8289-cc6fbd853a4d")
+		)
+		(instances
+			(project "edugen_V1"
+				(path "/22bced49-899b-4f83-96f4-80c21de1b8fb"
+					(reference "S302")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(at 217.17 81.28 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1f57a0fe-3de7-4c97-a469-dcfac4c5bbc0")
+		(property "Reference" "S317"
+			(at 218.694 81.534 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TS16-1212-75-BK-260-SMT-TR"
+			(at 212.09 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
+			(at 230.886 72.898 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 230.886 72.898 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
+			(at 230.886 72.898 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 230.886 72.898 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Same Sky"
+			(at 207.518 80.772 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
+			(at 211.582 80.772 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
+			(at 230.886 72.898 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "1.01"
+			(at 209.55 81.026 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
+			(at 230.886 72.898 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 230.886 72.898 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "3"
+			(uuid "39695c2c-e6f2-458b-9858-e98b8d0f25ce")
+		)
+		(pin "2"
+			(uuid "fe7cb669-dcd5-47e5-a5b2-5680beb02ff7")
+		)
+		(pin "4"
+			(uuid "ea8ff240-7881-4717-95bf-f64446d74dc8")
+		)
+		(pin "1"
+			(uuid "c8006203-c78f-4602-a06c-00e10019ae55")
+		)
+		(instances
+			(project "edugen_V1"
+				(path "/22bced49-899b-4f83-96f4-80c21de1b8fb"
+					(reference "S317")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(at 127 100.33 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "25d5cba3-e089-4d39-86b7-39e56739e61a")
+		(property "Reference" "S308"
+			(at 128.524 100.584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TS16-1212-75-BK-260-SMT-TR"
+			(at 121.92 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
+			(at 140.716 91.948 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 140.716 91.948 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
+			(at 140.716 91.948 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 140.716 91.948 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Same Sky"
+			(at 117.348 99.822 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
+			(at 121.412 99.822 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
+			(at 140.716 91.948 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "1.01"
+			(at 119.38 100.076 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
+			(at 140.716 91.948 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 140.716 91.948 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "3"
+			(uuid "ed86b9c3-0d03-467c-922c-28c29d803a08")
+		)
+		(pin "2"
+			(uuid "3dece18f-6d27-40e7-bc63-a2d44b1080fb")
+		)
+		(pin "4"
+			(uuid "28e1079a-e95d-413a-9cfd-32bcf0eee523")
+		)
+		(pin "1"
+			(uuid "bb09c6a4-65aa-4a52-88c7-a89a0c9e7330")
+		)
+		(instances
+			(project "edugen_V1"
+				(path "/22bced49-899b-4f83-96f4-80c21de1b8fb"
+					(reference "S308")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(at 127 130.81 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2cbb4eff-8dbb-4f34-ae56-22c4cad34a24")
+		(property "Reference" "S309"
+			(at 128.524 131.064 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TS16-1212-75-BK-260-SMT-TR"
+			(at 121.92 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
+			(at 140.716 122.428 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 140.716 122.428 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
+			(at 140.716 122.428 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 140.716 122.428 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Same Sky"
+			(at 117.348 130.302 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
+			(at 121.412 130.302 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
+			(at 140.716 122.428 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "1.01"
+			(at 119.38 130.556 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
+			(at 140.716 122.428 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 140.716 122.428 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "3"
+			(uuid "365cad18-8919-4c85-bc1d-95fe1b84dd0a")
+		)
+		(pin "2"
+			(uuid "9d758d9c-0ed1-40e6-ae6b-8b7202b08a40")
+		)
+		(pin "4"
+			(uuid "46615b61-6123-4078-ba6e-1e32a769d48e")
+		)
+		(pin "1"
+			(uuid "a8867342-9455-4be2-ae03-198b68616576")
+		)
+		(instances
+			(project "edugen_V1"
+				(path "/22bced49-899b-4f83-96f4-80c21de1b8fb"
+					(reference "S309")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(at 139.7 100.33 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "379d4446-7d14-4b6d-b86c-6dfa77e7a8ef")
+		(property "Reference" "S311"
+			(at 141.224 100.584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TS16-1212-75-BK-260-SMT-TR"
+			(at 134.62 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
+			(at 153.416 91.948 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 153.416 91.948 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
+			(at 153.416 91.948 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 153.416 91.948 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Same Sky"
+			(at 130.048 99.822 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
+			(at 134.112 99.822 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
+			(at 153.416 91.948 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "1.01"
+			(at 132.08 100.076 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
+			(at 153.416 91.948 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 153.416 91.948 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "3"
+			(uuid "656636d4-e55a-4a28-887c-9c384bfac2e2")
+		)
+		(pin "2"
+			(uuid "69c57748-172c-4ce8-a636-a3fa7c91ca2b")
+		)
+		(pin "4"
+			(uuid "e3b9a9c9-fb1b-4eb8-b11b-8be6c66b7b74")
+		)
+		(pin "1"
+			(uuid "df73b048-839c-4212-b6b8-20344ee9d8a3")
+		)
+		(instances
+			(project "edugen_V1"
+				(path "/22bced49-899b-4f83-96f4-80c21de1b8fb"
+					(reference "S311")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(at 139.7 130.81 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7f247db1-041a-4355-bea9-ead0e275483d")
+		(property "Reference" "S312"
+			(at 141.224 131.064 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TS16-1212-75-BK-260-SMT-TR"
+			(at 134.62 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
+			(at 153.416 122.428 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 153.416 122.428 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
+			(at 153.416 122.428 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 153.416 122.428 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Same Sky"
+			(at 130.048 130.302 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
+			(at 134.112 130.302 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
+			(at 153.416 122.428 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "1.01"
+			(at 132.08 130.556 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
+			(at 153.416 122.428 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 153.416 122.428 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "3"
+			(uuid "305ef987-6582-438e-8ced-0d4d2feb7aea")
+		)
+		(pin "2"
+			(uuid "207253a8-0fe5-417a-8402-c6ebc897e53f")
+		)
+		(pin "4"
+			(uuid "a58cd819-9702-4c25-af86-863c3fa03ed3")
+		)
+		(pin "1"
+			(uuid "5de861c4-4e68-411f-b442-f6e504059e19")
+		)
+		(instances
+			(project "edugen_V1"
+				(path "/22bced49-899b-4f83-96f4-80c21de1b8fb"
+					(reference "S312")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(at 191.77 81.28 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7f40078d-53c6-4252-8e2f-d6e7f62aa9d8")
+		(property "Reference" "S313"
+			(at 193.294 81.534 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TS16-1212-75-BK-260-SMT-TR"
+			(at 186.69 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
+			(at 205.486 72.898 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 205.486 72.898 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
+			(at 205.486 72.898 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 205.486 72.898 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Same Sky"
+			(at 182.118 80.772 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
+			(at 186.182 80.772 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
+			(at 205.486 72.898 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "1.01"
+			(at 184.15 81.026 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
+			(at 205.486 72.898 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 205.486 72.898 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "3"
+			(uuid "f94732fe-f473-44d3-a36d-02ad62dd6919")
+		)
+		(pin "2"
+			(uuid "a4180932-528a-447b-8315-0ec7f01bbe3c")
+		)
+		(pin "4"
+			(uuid "97c9e4e5-c931-4a2c-a3e8-6384deedbbb6")
+		)
+		(pin "1"
+			(uuid "1223c8f1-2ee8-4d39-8bcc-35dea2f87b87")
+		)
+		(instances
+			(project "edugen_V1"
+				(path "/22bced49-899b-4f83-96f4-80c21de1b8fb"
+					(reference "S313")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(at 114.3 100.33 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8a2c9a72-7fd6-427c-8078-684c31599d64")
+		(property "Reference" "S305"
+			(at 115.824 100.584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TS16-1212-75-BK-260-SMT-TR"
+			(at 109.22 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
+			(at 128.016 91.948 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 128.016 91.948 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
+			(at 128.016 91.948 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 128.016 91.948 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Same Sky"
+			(at 104.648 99.822 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
+			(at 108.712 99.822 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
+			(at 128.016 91.948 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "1.01"
+			(at 106.68 100.076 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
+			(at 128.016 91.948 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 128.016 91.948 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "3"
+			(uuid "bf58f4a3-1267-4c15-abe1-60c5341a5afb")
+		)
+		(pin "2"
+			(uuid "fec364aa-299d-4f65-ab86-99a6dcc40b50")
+		)
+		(pin "4"
+			(uuid "ce1227bc-3376-4c2d-9015-908bd8e6876d")
+		)
+		(pin "1"
+			(uuid "4354c6b4-4184-484a-b1b6-c39c3679737f")
+		)
+		(instances
+			(project "edugen_V1"
+				(path "/22bced49-899b-4f83-96f4-80c21de1b8fb"
+					(reference "S305")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(at 101.6 130.81 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8d84107a-b01b-42cb-821a-27da084c8e79")
+		(property "Reference" "S303"
+			(at 103.124 131.064 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TS16-1212-75-BK-260-SMT-TR"
+			(at 96.52 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
+			(at 115.316 122.428 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 115.316 122.428 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
+			(at 115.316 122.428 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 115.316 122.428 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Same Sky"
+			(at 91.948 130.302 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
+			(at 96.012 130.302 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
+			(at 115.316 122.428 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "1.01"
+			(at 93.98 130.556 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
+			(at 115.316 122.428 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 115.316 122.428 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "3"
+			(uuid "b65f6f97-9988-42c6-99a6-bc4d50e55cbb")
+		)
+		(pin "2"
+			(uuid "85a8c13b-f596-40fb-a053-2ba7faa6e9d5")
+		)
+		(pin "4"
+			(uuid "9999a7ef-9703-4f71-bd8a-650177b9f1f2")
+		)
+		(pin "1"
+			(uuid "1a5072cd-cba7-4ca0-bba5-c81297410492")
+		)
+		(instances
+			(project "edugen_V1"
+				(path "/22bced49-899b-4f83-96f4-80c21de1b8fb"
+					(reference "S303")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(at 204.47 111.76 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "904ce878-ad57-4567-8726-9c85da9c1d38")
+		(property "Reference" "S316"
+			(at 205.994 112.014 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TS16-1212-75-BK-260-SMT-TR"
+			(at 199.39 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
+			(at 218.186 103.378 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 218.186 103.378 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
+			(at 218.186 103.378 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 218.186 103.378 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Same Sky"
+			(at 194.818 111.252 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
+			(at 198.882 111.252 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
+			(at 218.186 103.378 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "1.01"
+			(at 196.85 111.506 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
+			(at 218.186 103.378 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 218.186 103.378 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "3"
+			(uuid "40e97625-1df1-4a8c-bc22-ca57a24973b7")
+		)
+		(pin "2"
+			(uuid "19e011e9-3e8b-4fdb-8dee-8449e3c06728")
+		)
+		(pin "4"
+			(uuid "00753625-c6d7-4ce7-9fbd-2b21ca00606e")
+		)
+		(pin "1"
+			(uuid "9de1cb58-b170-4283-9cf3-ff845ec143b9")
+		)
+		(instances
+			(project "edugen_V1"
+				(path "/22bced49-899b-4f83-96f4-80c21de1b8fb"
+					(reference "S316")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(at 217.17 111.76 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b56cb152-4aae-4d86-b70e-1e464691dbee")
+		(property "Reference" "S318"
+			(at 218.694 112.014 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TS16-1212-75-BK-260-SMT-TR"
+			(at 212.09 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
+			(at 230.886 103.378 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 230.886 103.378 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
+			(at 230.886 103.378 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 230.886 103.378 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Same Sky"
+			(at 207.518 111.252 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
+			(at 211.582 111.252 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
+			(at 230.886 103.378 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "1.01"
+			(at 209.55 111.506 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
+			(at 230.886 103.378 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 230.886 103.378 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "3"
+			(uuid "fa83ea40-ceb7-4f11-9ace-9f98e44675c4")
+		)
+		(pin "2"
+			(uuid "fc130649-f3e4-41a8-9572-ebc45842b8fc")
+		)
+		(pin "4"
+			(uuid "2a52ca56-f085-4dc0-949e-cc25bde1ba17")
+		)
+		(pin "1"
+			(uuid "3fc0425b-4874-4509-9c5e-c0b514f3133c")
+		)
+		(instances
+			(project "edugen_V1"
+				(path "/22bced49-899b-4f83-96f4-80c21de1b8fb"
+					(reference "S318")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(at 204.47 81.28 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c1ee182d-bf1c-47fe-90c0-562f40fd67e6")
+		(property "Reference" "S315"
+			(at 205.994 81.534 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TS16-1212-75-BK-260-SMT-TR"
+			(at 199.39 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
+			(at 218.186 72.898 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 218.186 72.898 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
+			(at 218.186 72.898 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 218.186 72.898 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Same Sky"
+			(at 194.818 80.772 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
+			(at 198.882 80.772 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
+			(at 218.186 72.898 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "1.01"
+			(at 196.85 81.026 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
+			(at 218.186 72.898 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 218.186 72.898 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "3"
+			(uuid "bf00c775-8681-4edd-b19d-77ac4243313a")
+		)
+		(pin "2"
+			(uuid "68c80b21-a55a-4c81-9c8e-2da51f42526f")
+		)
+		(pin "4"
+			(uuid "70d821a9-1ba3-49b3-af42-69deea8e42aa")
+		)
+		(pin "1"
+			(uuid "98049cad-6787-420d-b941-f0e57fb615cd")
+		)
+		(instances
+			(project "edugen_V1"
+				(path "/22bced49-899b-4f83-96f4-80c21de1b8fb"
+					(reference "S315")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(at 101.6 67.31 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c31c41f9-4900-4c8c-8ed5-03f5e719176c")
+		(property "Reference" "S301"
+			(at 103.124 67.564 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TS16-1212-75-BK-260-SMT-TR"
+			(at 96.52 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
+			(at 115.316 58.928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 115.316 58.928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
+			(at 115.316 58.928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 115.316 58.928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Same Sky"
+			(at 91.948 66.802 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
+			(at 96.012 66.802 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
+			(at 115.316 58.928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "1.01"
+			(at 93.98 67.056 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
+			(at 115.316 58.928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 115.316 58.928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "3"
+			(uuid "8dd511fe-2093-448d-a821-41eca781ec0c")
+		)
+		(pin "2"
+			(uuid "7e3080f8-ac33-456e-8fc0-9d76324478fd")
+		)
+		(pin "4"
+			(uuid "09472369-e8d7-4d4f-addd-21be14bffc5b")
+		)
+		(pin "1"
+			(uuid "a3fa4098-e784-4567-af99-387f765559af")
+		)
+		(instances
+			(project "edugen_V1"
+				(path "/22bced49-899b-4f83-96f4-80c21de1b8fb"
+					(reference "S301")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(at 191.77 111.76 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e402b9ac-8e3f-439a-952e-4fcdb39f66dc")
+		(property "Reference" "S314"
+			(at 193.294 112.014 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TS16-1212-75-BK-260-SMT-TR"
+			(at 186.69 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
+			(at 205.486 103.378 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 205.486 103.378 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
+			(at 205.486 103.378 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 205.486 103.378 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Same Sky"
+			(at 182.118 111.252 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
+			(at 186.182 111.252 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
+			(at 205.486 103.378 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "1.01"
+			(at 184.15 111.506 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
+			(at 205.486 103.378 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 205.486 103.378 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "3"
+			(uuid "8600875d-4ebb-4544-b431-3c63bf7c3bd1")
+		)
+		(pin "2"
+			(uuid "ce83d2cb-7c0d-4012-8816-01def10cb371")
+		)
+		(pin "4"
+			(uuid "50b72e74-fea2-46a6-8d55-2e84accfa4d3")
+		)
+		(pin "1"
+			(uuid "33e98143-a0c0-4666-acfa-c06626b22ee6")
+		)
+		(instances
+			(project "edugen_V1"
+				(path "/22bced49-899b-4f83-96f4-80c21de1b8fb"
+					(reference "S314")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(at 114.3 67.31 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f6b6b695-4e29-4b87-83ff-5d082b7cd895")
+		(property "Reference" "S304"
+			(at 115.824 67.564 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TS16-1212-75-BK-260-SMT-TR"
+			(at 109.22 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
+			(at 128.016 58.928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 128.016 58.928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
+			(at 128.016 58.928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 128.016 58.928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Same Sky"
+			(at 104.648 66.802 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
+			(at 108.712 66.802 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
+			(at 128.016 58.928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "1.01"
+			(at 106.68 67.056 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
+			(at 128.016 58.928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 128.016 58.928 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "3"
+			(uuid "eeda81d4-2d92-43d5-a558-7b482a8a360d")
+		)
+		(pin "2"
+			(uuid "97e66ce0-55be-43b0-836b-7b016ceb87ca")
+		)
+		(pin "4"
+			(uuid "d5467f93-e161-4bdd-a3c2-652b994b9a3a")
+		)
+		(pin "1"
+			(uuid "87a76357-79d5-4d78-89c5-f7a9de2de6f1")
+		)
+		(instances
+			(project "edugen_V1"
+				(path "/22bced49-899b-4f83-96f4-80c21de1b8fb"
+					(reference "S304")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(at 229.87 81.28 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f8c819e4-1193-49a7-ac5f-c6c781a572f6")
+		(property "Reference" "S319"
+			(at 231.394 81.534 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TS16-1212-75-BK-260-SMT-TR"
+			(at 224.79 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
+			(at 243.586 72.898 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 243.586 72.898 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
+			(at 243.586 72.898 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 243.586 72.898 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Same Sky"
+			(at 220.218 80.772 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
+			(at 224.282 80.772 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
+			(at 243.586 72.898 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "1.01"
+			(at 222.25 81.026 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
+			(at 243.586 72.898 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 243.586 72.898 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "3"
+			(uuid "ac93047a-e002-405c-9f76-418e06ca85a6")
+		)
+		(pin "2"
+			(uuid "d4b300b2-3e0a-4b65-a9ca-04f8253780e2")
+		)
+		(pin "4"
+			(uuid "f75e6609-0b37-48b3-a216-56d1f44d2e57")
+		)
+		(pin "1"
+			(uuid "874ae92c-d738-4afd-8637-0e1eb7eca18d")
+		)
+		(instances
+			(project "edugen_V1"
+				(path "/22bced49-899b-4f83-96f4-80c21de1b8fb"
+					(reference "S319")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(at 114.3 130.81 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fb6c54f2-a692-443a-a516-22f4a9cc70e5")
+		(property "Reference" "S306"
+			(at 115.824 131.064 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TS16-1212-75-BK-260-SMT-TR"
+			(at 109.22 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
+			(at 128.016 122.428 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 128.016 122.428 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
+			(at 128.016 122.428 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
+			(at 128.016 122.428 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Same Sky"
+			(at 104.648 130.302 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
+			(at 108.712 130.302 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
+			(at 128.016 122.428 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "1.01"
+			(at 106.68 130.556 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
+			(at 128.016 122.428 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 128.016 122.428 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "3"
+			(uuid "5b57c425-637d-4ffe-9135-20b89ff7304e")
+		)
+		(pin "2"
+			(uuid "21844b63-475c-4e63-a29b-2cc8bba3012d")
+		)
+		(pin "4"
+			(uuid "5e878752-a213-44d6-b6df-fd80eda7f9e3")
+		)
+		(pin "1"
+			(uuid "d00aa12e-4f77-4c06-a3c3-42c78659f178")
+		)
+		(instances
+			(project "edugen_V1"
+				(path "/22bced49-899b-4f83-96f4-80c21de1b8fb"
+					(reference "S306")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "3")
+		)
+	)
+)
