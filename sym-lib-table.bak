@@ -8,4 +8,5 @@
 	(lib (name "TS16-1212-75-BK-260-SMT-TR") (type "KiCad") (uri "${KIPRJMOD}/external footprints/TS16-1212-75-BK-260-SMT-TR/TS16-1212-75-BK-260-SMT-TR.kicad_sym") (options "") (descr ""))
 	(lib (name "LM337IMP_NOPB") (type "KiCad") (uri "${KIPRJMOD}/external footprints/LM337IMP_NOPB/LM337IMP_NOPB.kicad_sym") (options "") (descr ""))
 	(lib (name "LM317MBSTT3G") (type "KiCad") (uri "${KIPRJMOD}/external footprints/LM317MBSTT3G/LM317MBSTT3G.kicad_sym") (options "") (descr ""))
+	(lib (name "THS3091DDAR") (type "KiCad") (uri "${KIPRJMOD}/external footprints/THS3091DDAR/THS3091DDAR.kicad_sym") (options "") (descr ""))
 )

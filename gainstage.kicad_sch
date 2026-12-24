@@ -3293,7 +3293,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 168.91 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -3476,7 +3476,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 52.07 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -3560,7 +3560,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 95.25 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -3648,7 +3648,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 208.28 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3730,7 +3730,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 119.38 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -3816,7 +3816,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 105.41 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -3980,7 +3980,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 119.38 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -4233,7 +4233,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 191.77 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -4348,7 +4348,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "661c2691-ed1e-4eec-9fa4-20c7b84f2323")
+			(uuid "661c2691-ed1e-4eec-9fa4-20c7b84f2324")
 		)
 		(instances
 			(project "edugen_V1"
@@ -4391,7 +4391,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 213.36 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -4693,7 +4693,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "661c2691-ed1e-4eec-9fa4-20c7b84f2323")
+			(uuid "661c2691-ed1e-4eec-9fa4-20c7b84f2325")
 		)
 		(instances
 			(project "edugen_V1"
@@ -4909,7 +4909,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 119.38 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -5028,7 +5028,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "661c2691-ed1e-4eec-9fa4-20c7b84f2323")
+			(uuid "661c2691-ed1e-4eec-9fa4-20c7b84f2326")
 		)
 		(instances
 			(project "edugen_V1"
@@ -5073,7 +5073,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 105.41 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -5157,7 +5157,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 180.34 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -5243,7 +5243,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 191.77 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -5509,7 +5509,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 217.17 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -5591,7 +5591,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 39.37 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -5755,7 +5755,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 177.8 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -5837,7 +5837,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 177.8 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -5917,7 +5917,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
 			(at 158.75 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -6039,7 +6039,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "c5df5d65-32d3-46aa-ba85-6b9eb0f33b4f")
+			(uuid "c5df5d65-32d3-46aa-ba85-6b9eb0f33b50")
 		)
 		(instances
 			(project "edugen_V1"
@@ -6385,7 +6385,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "fa7a5dfd-4975-473a-ac26-7424a7c4dc7a")
+			(uuid "fa7a5dfd-4975-473a-ac26-7424a7c4dc7b")
 		)
 		(instances
 			(project "edugen_V1"

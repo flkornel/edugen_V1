@@ -4061,7 +4061,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:ETSSOP-20-1EP_4.4x6.5mm_P0.65mm_EP3x4.2mm"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 129.54 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -4218,7 +4218,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 116.84 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -4297,7 +4297,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 220.98 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -4376,7 +4376,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:ETSSOP-20-1EP_4.4x6.5mm_P0.65mm_EP3x4.2mm"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 162.56 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -4614,7 +4614,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 210.82 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -4849,7 +4849,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 119.38 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -4928,7 +4928,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 223.52 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -5323,7 +5323,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "XAL4030-682MEC:IND_XAL4030-682MEC"
 			(at 209.55 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -5347,6 +5347,17 @@
 		)
 		(property "Description" "Inductor, small symbol"
 			(at 209.55 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "coilcraft XAL4040-153ME_ "
+			(at 211.328 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5402,7 +5413,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:ETSSOP-20-1EP_4.4x6.5mm_P0.65mm_EP3x4.2mm"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 62.23 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -5481,7 +5492,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 119.38 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -5870,7 +5881,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:ETSSOP-20-1EP_4.4x6.5mm_P0.65mm_EP3x4.2mm"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 128.27 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -6027,7 +6038,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:ETSSOP-20-1EP_4.4x6.5mm_P0.65mm_EP3x4.2mm"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 132.08 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -6184,7 +6195,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 152.4 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -6499,7 +6510,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 116.84 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -6735,7 +6746,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
 			(at 72.39 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -7013,7 +7024,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 210.82 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -7386,7 +7397,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 152.4 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -7468,7 +7479,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:ETSSOP-20-1EP_4.4x6.5mm_P0.65mm_EP3x4.2mm"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 234.95 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -7550,7 +7561,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:ETSSOP-20-1EP_4.4x6.5mm_P0.65mm_EP3x4.2mm"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 234.95 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7967,7 +7978,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 64.77 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -8046,7 +8057,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:ETSSOP-20-1EP_4.4x6.5mm_P0.65mm_EP3x4.2mm"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 64.77 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -8195,7 +8206,7 @@
 			)
 		)
 		(property "Value" "6,8u"
-			(at 207.01 36.322 90)
+			(at 207.01 36.83 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8205,7 +8216,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "XAL4030-682MEC:IND_XAL4030-682MEC"
 			(at 209.55 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -8229,6 +8240,17 @@
 		)
 		(property "Description" "Inductor, small symbol"
 			(at 209.55 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "part" " Wuerth 74438357068 coilcraft XAL4030-682ME_ "
+			(at 209.042 35.052 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8284,7 +8306,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:ETSSOP-20-1EP_4.4x6.5mm_P0.65mm_EP3x4.2mm"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 162.56 55.88 0)
 			(hide yes)
 			(show_name no)

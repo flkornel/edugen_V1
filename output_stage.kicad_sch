@@ -1055,7 +1055,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SP4T_Switch:SLW-178562-3A-S-D"
+		(symbol "SLW-178562-3A-S-D:SLW-178562-3A-S-D"
 			(pin_names
 				(offset 1.016)
 			)
@@ -4305,7 +4305,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 149.86 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -4555,7 +4555,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 43.18 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -4713,7 +4713,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1210_3225Metric"
 			(at 318.77 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -4794,7 +4794,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 299.72 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -5138,7 +5138,7 @@
 				)
 			)
 		)
-		(property "Value" "R_Small"
+		(property "Value" "1k21"
 			(at 254 119.126 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5148,7 +5148,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 254 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -5236,7 +5236,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 85.09 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -5835,7 +5835,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 85.09 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -5921,7 +5921,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 149.86 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -6080,7 +6080,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 83.82 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -6243,7 +6243,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 97.79 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -6329,7 +6329,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 57.15 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -6409,7 +6409,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 317.5 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -7032,7 +7032,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 102.87 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -7079,6 +7079,172 @@
 					(variant
 						(name "STARTER")
 						(dnp yes)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SLW-178562-3A-S-D:SLW-178562-3A-S-D")
+		(at 170.18 223.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "b6fba286-8072-4f66-9669-da94b8db6d2c")
+		(property "Reference" "S601"
+			(at 162.56 233.426 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SLW-178562-3A-S-D"
+			(at 161.798 235.966 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "SLW-178562-3A-S-D:SW_SLW-178562-3A-S-D"
+			(at 170.18 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/SLW-178562-3A-S-D_Same_Sky.pdf"
+			(at 170.18 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "Switch Slide ON ON ON SP3T Raised Slide 0.3A 50VDC 10000Cycles PC Pins Thru-Hole"
+			(at 170.18 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/SLW-178562-3A-S-D_Same_Sky.pdf"
+			(at 170.18 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Same Sky"
+			(at 170.18 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "SLW-178562-3A-S-D"
+			(at 170.18 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "1.01"
+			(at 170.18 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/SLW-178562-3A-S-D/Same+Sky/view-part/"
+			(at 170.18 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 170.18 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "2"
+			(uuid "cf8ec442-437d-484a-8556-e28ddab94c38")
+		)
+		(pin "1"
+			(uuid "a64bae03-eaad-451c-bdbe-e5ed36a4dcf4")
+		)
+		(pin "3"
+			(uuid "cc3994ab-966d-4300-b703-ba154351633b")
+		)
+		(pin "4"
+			(uuid "7efaad86-c66c-454e-ba6c-36de5cd1b4db")
+		)
+		(instances
+			(project "edugen_V1"
+				(path "/49fd6b71-eb9e-438e-9974-37654c2eaa26"
+					(reference "S601")
+					(unit 1)
+					(variant
+						(name "STARTER")
+						(dnp no)
 					)
 				)
 			)
@@ -7272,7 +7438,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 97.79 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -7357,7 +7523,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 83.82 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -7531,7 +7697,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 85.09 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -7616,7 +7782,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 312.42 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -7663,176 +7829,6 @@
 					(variant
 						(name "STARTER")
 						(dnp yes)
-					)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "SP4T_Switch:SLW-178562-3A-S-D")
-		(at 170.18 223.52 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "dae99186-451e-4105-ae8a-2617ae748ed5")
-		(property "Reference" "S601"
-			(at 172.72 216.916 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "SLW-178562-3A-S-D"
-			(at 181.61 233.68 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "SLW-178562-3A-S-D:SW_SLW-178562-3A-S-D"
-			(at 170.18 223.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/SLW-178562-3A-S-D_Same_Sky.pdf"
-			(at 170.18 223.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Description" "Switch Slide ON ON ON SP3T Raised Slide 0.3A 50VDC 10000Cycles PC Pins Thru-Hole"
-			(at 170.18 223.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/SLW-178562-3A-S-D_Same_Sky.pdf"
-			(at 170.18 223.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Same Sky"
-			(at 170.18 223.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "SLW-178562-3A-S-D"
-			(at 170.18 223.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "PARTREV" "1.01"
-			(at 170.18 223.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/SLW-178562-3A-S-D/Same+Sky/view-part/"
-			(at 170.18 223.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "STANDARD" "Manufacturer Recommendations"
-			(at 170.18 223.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(pin "4"
-			(uuid "d2bee4c0-3dc0-4c03-87da-17330541e22d")
-		)
-		(pin "3"
-			(uuid "dbe4d5b3-a33d-49c1-9747-676566c35a87")
-		)
-		(pin "1"
-			(uuid "6ad2cf51-0f51-4b8c-815d-221bc56b0197")
-		)
-		(pin "2"
-			(uuid "65f7d2f9-4eae-49cb-946c-04cef4860b2a")
-		)
-		(instances
-			(project "edugen_V1"
-				(path "/49fd6b71-eb9e-438e-9974-37654c2eaa26"
-					(reference "S601")
-					(unit 1)
-					(variant
-						(name "STARTER")
-						(dnp no)
-						(field
-							(name "Footprint")
-							(value "SP4T:SW_SLW-178562-3A-S-D")
-						)
 					)
 				)
 			)
@@ -8029,7 +8025,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "R_Small"
+		(property "Value" "1k21"
 			(at 226.06 123.1899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8040,7 +8036,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 228.6 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -8074,10 +8070,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "49507f8c-2dd4-46a1-8801-b1266ba445cf")
+			(uuid "49507f8c-2dd4-46a1-8801-b1266ba445d0")
 		)
 		(pin "1"
-			(uuid "f50fa22e-c484-4b08-ae31-dc5a13bacdbf")
+			(uuid "f50fa22e-c484-4b08-ae31-dc5a13bacdc0")
 		)
 		(instances
 			(project "edugen_V1"
@@ -8127,7 +8123,7 @@
 				)
 			)
 		)
-		(property "Footprint" "BNC_731000105:MOLEX_731000105"
+		(property "Footprint" "731000105:MOLEX_731000105_1"
 			(at 368.3 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -8323,7 +8319,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 57.15 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -8493,7 +8489,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 299.72 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -8590,7 +8586,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 149.86 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -8671,7 +8667,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 85.09 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -8767,7 +8763,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 97.79 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -8940,7 +8936,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 102.87 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -9024,7 +9020,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 102.87 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -9110,7 +9106,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 43.18 39.37 0)
 			(hide yes)
 			(show_name no)

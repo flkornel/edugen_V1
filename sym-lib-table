@@ -1,6 +1,5 @@
 (sym_lib_table
 	(version 7)
-	(lib (name "SP4T_Switch") (type "KiCad") (uri "${KIPRJMOD}/external footprints/SLW-178562-3A-S-D") (options "") (descr ""))
 	(lib (name "BNC_731000105") (type "KiCad") (uri "${KIPRJMOD}/external footprints/731000105/731000105.kicad_sym") (options "") (descr ""))
 	(lib (name "PT01-D115D-B103") (type "KiCad") (uri "${KIPRJMOD}/external footprints/PT01-D115D-B103/PT01-D115D-B103.kicad_sym") (options "") (descr ""))
 	(lib (name "UJ2-BH-1-TH") (type "KiCad") (uri "${KIPRJMOD}/external footprints/UJ2-BH-1-TH/UJ2-BH-1-TH.kicad_sym") (options "") (descr ""))
@@ -9,4 +8,5 @@
 	(lib (name "LM337IMP_NOPB") (type "KiCad") (uri "${KIPRJMOD}/external footprints/LM337IMP_NOPB/LM337IMP_NOPB.kicad_sym") (options "") (descr ""))
 	(lib (name "LM317MBSTT3G") (type "KiCad") (uri "${KIPRJMOD}/external footprints/LM317MBSTT3G/LM317MBSTT3G.kicad_sym") (options "") (descr ""))
 	(lib (name "THS3091DDAR") (type "KiCad") (uri "${KIPRJMOD}/external footprints/THS3091DDAR/THS3091DDAR.kicad_sym") (options "") (descr ""))
+	(lib (name "SLW-178562-3A-S-D") (type "KiCad") (uri "${KIPRJMOD}/external footprints/SLW-178562-3A-S-D/SLW-178562-3A-S-D.kicad_sym") (options "") (descr ""))
 )

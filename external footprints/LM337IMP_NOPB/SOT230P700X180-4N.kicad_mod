@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at -0.025 -4.754 0)
 		(layer "F.SilkS")
-		(uuid "c644b68e-9e81-40a7-a084-1a44e8373f40")
+		(uuid "c8050e6a-6ec9-4f80-b8a7-7b42e274228c")
 		(effects
 			(font
 				(size 1 1)
@@ -17,7 +17,7 @@
 	(property "Value" "SOT230P700X180-4N"
 		(at 7.595 4.365 0)
 		(layer "F.Fab")
-		(uuid "278c237b-a745-4195-9c7b-e7e9d0a5a0f5")
+		(uuid "8c2ec6f4-32df-449f-a205-88b2d7f06e8a")
 		(effects
 			(font
 				(size 1 1)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "3e172933-5f20-44f7-99bf-41eaa0573865")
+		(uuid "7e22fc4e-96e5-441a-ae0b-95f60575de0d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40,7 +40,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "2200b050-fdcb-415c-9829-f3b11bf4393b")
+		(uuid "ff9e0022-6651-4a38-abe8-c5b1d6df2871")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -57,7 +57,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "b7fdf49b-fe2d-425e-9d96-3a05d4f0c73b")
+		(uuid "e29baad2-9f2c-4a53-96b1-29f8cfe658f4")
 	)
 	(fp_line
 		(start -1.75 3.25)
@@ -67,7 +67,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "87684fbb-5e63-4b2e-883b-44caee9acbe1")
+		(uuid "f31ddbc3-f04b-415b-8be8-0898ce5a169b")
 	)
 	(fp_line
 		(start 1.75 -3.25)
@@ -77,7 +77,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "4e0b819e-bfe1-422b-9e93-657d5951b45d")
+		(uuid "38a09990-0cfb-4640-abdc-f16eb81c4f2e")
 	)
 	(fp_line
 		(start 1.75 3.25)
@@ -87,7 +87,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "cf6e4a3f-4f75-45f3-a0fa-1c67b2fb1063")
+		(uuid "bf80ebe4-4eda-4150-9c25-648be4415d77")
 	)
 	(fp_circle
 		(center -4.6 -2.3)
@@ -98,7 +98,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "ba2da59b-447d-4e2d-b4b9-c8e882f06df5")
+		(uuid "b40fd886-67a2-4fc7-98d1-dbc85c97f357")
 	)
 	(fp_line
 		(start -4.225 -3.025)
@@ -108,7 +108,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "66ce84fd-62d8-4a23-b42c-c8b91f2c3293")
+		(uuid "735c82bb-bbd6-4d62-b12b-8814a3fb6777")
 	)
 	(fp_line
 		(start -4.225 3.025)
@@ -118,7 +118,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "71fd2d8a-4b44-409f-80f4-266fc3647b0b")
+		(uuid "95c9836a-0751-4958-a687-ae77246b3f8d")
 	)
 	(fp_line
 		(start -2 -3.5)
@@ -128,7 +128,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "5f29eeb3-7232-48ff-903e-186c17f7a794")
+		(uuid "b1871977-f012-4dd0-9434-7a62efb655f4")
 	)
 	(fp_line
 		(start -2 -3.025)
@@ -138,7 +138,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "3abda4ea-f27f-45ef-8717-73263516187f")
+		(uuid "c006b646-b6b2-40d8-89e4-a2ccc92133bd")
 	)
 	(fp_line
 		(start -2 3.025)
@@ -148,7 +148,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "479734bd-e1c1-46c8-8a81-ad8be3831b87")
+		(uuid "b0b7d215-b628-479f-b899-980d95279473")
 	)
 	(fp_line
 		(start -2 3.5)
@@ -158,7 +158,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "56776ccc-43db-4389-ad03-c878e84e7d7a")
+		(uuid "bdf9d6b0-c0f7-4603-8efc-c02dedb998be")
 	)
 	(fp_line
 		(start 2 -3.5)
@@ -168,7 +168,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "c593acb3-0594-4bcf-aa5c-b9b21723cf94")
+		(uuid "3a50884c-6ed4-4f77-ade3-a7d60fa7b5f2")
 	)
 	(fp_line
 		(start 2 -1.875)
@@ -178,7 +178,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "d14fc87f-3f87-40c2-83f7-b8b096fb38e6")
+		(uuid "b6a9d685-17e8-4f4f-b2ad-d201f26a9537")
 	)
 	(fp_line
 		(start 2 1.875)
@@ -188,7 +188,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "4db94b4b-70fe-41d2-b4d0-d84f1ac56565")
+		(uuid "20399ca7-56db-4adc-91cf-81f2654dc67b")
 	)
 	(fp_line
 		(start 2 3.5)
@@ -198,7 +198,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "15793777-d2dd-434d-8f16-01c27411c0a8")
+		(uuid "79338655-7186-4edd-ae54-d5cf94506894")
 	)
 	(fp_line
 		(start 4.225 -1.875)
@@ -208,7 +208,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "e0aad0a7-3655-4492-a2dd-ce9836230b83")
+		(uuid "910c86fb-3d05-468c-8e63-73a671d40cc0")
 	)
 	(fp_line
 		(start 4.225 1.875)
@@ -218,7 +218,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "896988cf-c34a-4191-a4a7-7845a1c550bb")
+		(uuid "dce6282a-f5f3-4f11-835f-31a3459bd8a3")
 	)
 	(fp_line
 		(start -1.75 -3.25)
@@ -228,7 +228,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "ad6ece7b-d75a-4e09-8c8d-8277bc185cde")
+		(uuid "c6a08f8b-048b-46e7-bfba-eb3753ff4d77")
 	)
 	(fp_line
 		(start 1.75 -3.25)
@@ -238,7 +238,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "5020e37f-54d2-4fa0-8683-5a968ed4dbc2")
+		(uuid "59e74d95-e3ec-41eb-8afb-0e2d47b829bd")
 	)
 	(fp_line
 		(start 1.75 -3.25)
@@ -248,7 +248,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "aaf16c0b-6150-4aa9-9dea-49af607f6008")
+		(uuid "f4e878d1-df68-41bc-bacf-2ec1b060e2ba")
 	)
 	(fp_line
 		(start 1.75 3.25)
@@ -258,7 +258,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "ebecf83f-2a5d-4f42-a411-921c5ac83092")
+		(uuid "d67d0d9f-56ef-480c-a728-56a3e0ae5251")
 	)
 	(fp_circle
 		(center -4.6 -2.3)
@@ -269,35 +269,46 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "ad0b59c7-80b2-453e-9015-9ba71eafa2be")
+		(uuid "80d16862-f6d3-4703-8f82-c064cd191b5d")
 	)
 	(pad "1" smd rect
 		(at -2.9 -2.3)
 		(size 2.15 0.95)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.102)
-		(uuid "86be56ac-27da-49a2-9f9b-27e153d583b7")
+		(uuid "00f59dbe-befc-4491-a17f-d251ad0de372")
 	)
 	(pad "2" smd rect
 		(at -2.9 0)
 		(size 2.15 0.95)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.102)
-		(uuid "1e4a0ec4-942b-450f-a9d0-357cfa96d8cf")
+		(uuid "8ff1b771-5304-4469-a60b-0ba2cab9c78c")
 	)
 	(pad "3" smd rect
 		(at -2.9 2.3)
 		(size 2.15 0.95)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.102)
-		(uuid "442c0fe1-2e8a-4b22-98a7-c26dd498f433")
+		(uuid "0a226f35-209a-470e-94c1-349ac63ce698")
 	)
 	(pad "4" smd rect
 		(at 2.9 0)
 		(size 2.15 3.25)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.102)
-		(uuid "320a8245-bd42-43b1-8ac5-38722f81fe6f")
+		(uuid "e68efc2b-b4f0-4b03-b665-6b5bd3e7f2a7")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/external footprints/LM337IMP_NOPB/LM337IMP_NOPB.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
 )
