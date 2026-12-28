@@ -69,7 +69,13 @@
           "thermal_relief_spoke_width": 0.5
         }
       },
-      "diff_pair_dimensions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
       "drc_exclusions": [],
       "meta": {
         "version": 2
@@ -206,7 +212,13 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0,
+        0.3,
+        0.6,
+        0.9,
+        1.2
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -233,7 +245,12 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -771,7 +788,7 @@
       },
       {
         "filename": "buttons.kicad_sch",
-        "name": "BUTTONS",
+        "name": "BUTTONS_LCD",
         "uuid": "22bced49-899b-4f83-96f4-80c21de1b8fb"
       },
       {
@@ -780,7 +797,7 @@
         "uuid": "49fd6b71-eb9e-438e-9974-37654c2eaa26"
       }
     ],
-    "used_designators": "#PWR1-34,#PWR101-124,#PWR201-228,#PWR301-310,#PWR401-415,#PWR501-521,#PWR601-617,#PWR4001-4005,AD1-2,C1-34,C101-111,C201-212,C301-311,C401-417,C501-517,C601-604,C4001-4009,D1-2,D101-102,D401-404,D501-503,D601-604,J1-2,J101-102,J401-402,J501,J601,L1-4,L101-103,L401,L501,L4001,Q401-403,Q501-503,Q601-604,R1-16,R101-110,R201-209,R301-303,R401-420,R501-520,R601-619,R4001-4004,RL401-404,RL501-503,RL601-604,RV401-402,S301-320,S401-402,S501-520,S601-602,U1-9,U101-104,U201-207,U301-302,U401-406,U501-504,U601-602,U4001-4003,Y1-2,Y201,Y301,Y401",
+    "used_designators": "#PWR1-34,#PWR101-127,#PWR201-228,#PWR301-310,#PWR401-419,#PWR501-521,#PWR601-617,#PWR4001-4005,AD1-2,C1-34,C101-111,C201-212,C301-311,C401-417,C501-517,C601-604,C4001-4009,D1-2,D101-103,D401-404,D501-503,D601-604,J1-2,J101-103,J301-303,J401-402,J501,J601,L1-4,L101-103,L401,L501,L4001,Q401-403,Q501-503,Q601-604,R1-16,R101-111,R201-209,R301-303,R401-420,R501-520,R601-619,R4001-4004,RL401-404,RL501-503,RL601-604,RV401-402,S101-102,S301-320,S401-402,S501-520,S601-602,U1-9,U101-105,U201-207,U301-302,U401-406,U501-504,U601-602,U4001-4003,Y1-2,Y201-202,Y301,Y401-403",
     "variants": [
       {
         "description": "MCU controlled gain, and output control, SCPI support via serial",
@@ -799,7 +816,7 @@
     ],
     [
       "22bced49-899b-4f83-96f4-80c21de1b8fb",
-      "BUTTONS"
+      "BUTTONS_LCD"
     ],
     [
       "6df66a9e-44d1-4567-89a1-bc05dfa14dfc",
