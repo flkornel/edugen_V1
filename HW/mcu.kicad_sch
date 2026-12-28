@@ -3151,16 +3151,6 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 54.61) (xy 184.15 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2b70f431-77e8-46d5-8ff2-43b14c5729a0")
-	)
-	(wire
-		(pts
 			(xy 328.93 166.37) (xy 346.71 166.37)
 		)
 		(stroke
@@ -3218,6 +3208,16 @@
 			(type default)
 		)
 		(uuid "36559518-871a-42f6-83c6-0ad7cc263d39")
+	)
+	(wire
+		(pts
+			(xy 172.72 52.07) (xy 184.15 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "380e4487-7c8c-4304-857c-a32b253169e4")
 	)
 	(wire
 		(pts
@@ -4737,9 +4737,9 @@
 			)
 		)
 	)
-	(global_label "MCU_PB5_SCK"
+	(global_label "MCU_PB4_SCK"
 		(shape input)
-		(at 184.15 54.61 0)
+		(at 184.15 52.07 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4749,7 +4749,7 @@
 		)
 		(uuid "170db40f-a937-4f01-8f4d-71eacaca1352")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 200.6213 54.61 0)
+			(at 197.3268 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6382,7 +6382,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:MSOP-8-1EP_3x3mm_P0.65mm_EP1.68x1.88mm"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 292.1 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -6726,7 +6726,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:MSOP-8-1EP_3x3mm_P0.65mm_EP1.68x1.88mm"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 346.71 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -8700,7 +8700,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:MSOP-8-1EP_3x3mm_P0.65mm_EP1.68x1.88mm"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 328.93 162.56 0)
 			(hide yes)
 			(show_name no)
