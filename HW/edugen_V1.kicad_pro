@@ -66,7 +66,7 @@
           "pad_connection": 1,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
-          "thermal_relief_spoke_width": 0.5
+          "thermal_relief_spoke_width": 0.25
         }
       },
       "diff_pair_dimensions": [
@@ -146,11 +146,11 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.0,
+        "min_clearance": 0.15,
         "min_connection": 0.0,
         "min_copper_edge_clearance": 0.5,
         "min_groove_width": 0.0,
-        "min_hole_clearance": 0.25,
+        "min_hole_clearance": 0.35,
         "min_hole_to_hole": 0.25,
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.1,
@@ -159,9 +159,9 @@
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.2,
+        "min_track_width": 0.15,
         "min_via_annular_width": 0.1,
-        "min_via_diameter": 0.5,
+        "min_via_diameter": 0.3,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
       },
@@ -214,6 +214,7 @@
       ],
       "track_widths": [
         0.0,
+        0.2,
         0.254,
         0.3,
         0.4,
@@ -800,7 +801,7 @@
         "uuid": "49fd6b71-eb9e-438e-9974-37654c2eaa26"
       }
     ],
-    "used_designators": "#PWR1-34,#PWR101-127,#PWR201-228,#PWR301-310,#PWR401-419,#PWR501-521,#PWR601-617,#PWR4001-4005,AD1-2,C1-34,C101-111,C201-212,C301-311,C401-417,C501-517,C601-604,C4001-4009,D1-2,D101-103,D401-404,D501-503,D601-604,J1-2,J101-103,J301-303,J401-402,J501,J601,L1-4,L101-103,L401,L501,L4001,Q401-403,Q501-503,Q601-604,R1-16,R101-111,R201-209,R301-303,R401-420,R501-520,R601-619,R4001-4004,RL401-404,RL501-503,RL601-604,RV401-402,S101-102,S301-320,S401-402,S501-520,S601-602,U1-9,U101-105,U201-207,U301-302,U401-406,U501-504,U601-602,U4001-4003,Y1-2,Y201-202,Y301,Y401-403",
+    "used_designators": "#PWR1-34,#PWR101-128,#PWR201-228,#PWR301-310,#PWR401-419,#PWR501-521,#PWR601-625,#PWR4001-4005,AD1-2,C1-34,C101-111,C201-212,C301-311,C401-417,C501-517,C601-604,C4001-4009,D1-2,D101-103,D401-404,D501-503,D601-604,J1-2,J101-103,J301-303,J401-402,J501,J601,L1-4,L101-103,L401,L501,L4001,Q401-403,Q501-503,Q601-604,R1-16,R101-111,R201-209,R301-303,R401-420,R501-520,R601-619,R4001-4004,RL401-404,RL501-503,RL601-604,RV401-402,S101-102,S301-320,S401-402,S501-520,S601-602,U1-9,U101-105,U201-207,U301-302,U401-406,U501-504,U601-602,U4001-4003,Y1-2,Y201-202,Y301,Y401-403",
     "variants": [
       {
         "description": "MCU controlled gain, and output control, SCPI support via serial",

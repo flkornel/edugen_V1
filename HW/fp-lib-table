@@ -15,4 +15,5 @@
 	(lib (name "ECS-160-20-3X-TR") (type "KiCad") (uri "${KIPRJMOD}/external footprints/ECS-160-20-3X-TR") (options "") (descr ""))
 	(lib (name "LM78L05ACM") (type "KiCad") (uri "${KIPRJMOD}/external footprints/LM78L05ACM") (options "") (descr ""))
 	(lib (name "SLW-1277744-3A-N-D") (type "KiCad") (uri "${KIPRJMOD}/external footprints/SLW-1277744-3A-N-D") (options "") (descr ""))
+	(lib (name "PTS_647_SN50_SMTR2_LFS") (type "KiCad") (uri "${KIPRJMOD}/external footprints/PTS_647_SN50_SMTR2_LFS") (options "") (descr ""))
 )

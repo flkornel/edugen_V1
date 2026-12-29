@@ -766,7 +766,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR"
+		(symbol "PTS_647_SN50_SMTR2_LFS:PTS_647_SN50_SMTR2_LFS"
 			(pin_names
 				(offset 1.016)
 			)
@@ -776,7 +776,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "S"
-				(at -16.002 -5.334 0)
+				(at -2.54 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -786,8 +786,8 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "TS16-1212-75-BK-260-SMT-TR"
-				(at -16.002 -1.524 0)
+			(property "Value" "PTS_647_SN50_SMTR2_LFS"
+				(at -2.54 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -797,8 +797,8 @@
 					(justify left top)
 				)
 			)
-			(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
-				(at 8.382 -13.716 0)
+			(property "Footprint" "PTS_647_SN50_SMTR2_LFS:SW_PTS_647_SN50_SMTR2_LFS"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -809,8 +809,8 @@
 					(justify bottom)
 				)
 			)
-			(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-				(at 8.382 -13.716 0)
+			(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -821,8 +821,8 @@
 					(justify bottom)
 				)
 			)
-			(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
-				(at 8.382 -13.716 0)
+			(property "Description" "Tactile Switch SPST-NO Top Actuated Surface Mount"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -833,8 +833,8 @@
 					(justify bottom)
 				)
 			)
-			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-				(at 8.382 -13.716 0)
+			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -845,8 +845,8 @@
 					(justify bottom)
 				)
 			)
-			(property "MANUFACTURER" "Same Sky"
-				(at 0.508 9.652 0)
+			(property "MANUFACTURER" "C&K"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -857,8 +857,8 @@
 					(justify bottom)
 				)
 			)
-			(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
-				(at 0.508 5.588 0)
+			(property "MAXIMUM_PACKAGE_HEIGHT" "5.0 mm"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -869,8 +869,8 @@
 					(justify bottom)
 				)
 			)
-			(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
-				(at 8.382 -13.716 0)
+			(property "MPN" "PTS 647 SN50 SMTR2 LFS"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -881,8 +881,8 @@
 					(justify bottom)
 				)
 			)
-			(property "PARTREV" "1.01"
-				(at 0.254 7.62 0)
+			(property "PARTREV" "4 Apr 22"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -893,8 +893,8 @@
 					(justify bottom)
 				)
 			)
-			(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
-				(at 8.382 -13.716 0)
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/PTS%20647%20SN50%20SMTR2%20LFS/C%2526K/view-part/"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -906,7 +906,7 @@
 				)
 			)
 			(property "STANDARD" "Manufacturer Recommendations"
-				(at 8.382 -13.716 0)
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -917,7 +917,7 @@
 					(justify bottom)
 				)
 			)
-			(symbol "TS16-1212-75-BK-260-SMT-TR_0_0"
+			(symbol "PTS_647_SN50_SMTR2_LFS_0_0"
 				(polyline
 					(pts
 						(xy -2.54 0) (xy -5.08 0)
@@ -1296,16 +1296,6 @@
 			)
 			(embedded_fonts no)
 		)
-	)
-	(text "Mounting purposes only, NC on all tracks\n"
-		(exclude_from_sim no)
-		(at 38.354 139.446 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "94e39caf-6a18-4010-959c-9d7c6f898da9")
 	)
 	(junction
 		(at 203.2 86.36)
@@ -2953,7 +2943,7 @@
 		)
 	)
 	(symbol
-		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(lib_id "PTS_647_SN50_SMTR2_LFS:PTS_647_SN50_SMTR2_LFS")
 		(at 228.6 78.74 90)
 		(unit 1)
 		(body_style 1)
@@ -2984,8 +2974,8 @@
 				)
 			)
 		)
-		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
-			(at 242.316 70.358 0)
+		(property "Footprint" "PTS_647_SN50_SMTR2_LFS:SW_PTS_647_SN50_SMTR2_LFS"
+			(at 228.6 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2996,8 +2986,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 242.316 70.358 0)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 228.6 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3008,8 +2998,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
-			(at 242.316 70.358 0)
+		(property "Description" "Tactile Switch SPST-NO Top Actuated Surface Mount"
+			(at 228.6 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3020,8 +3010,8 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 242.316 70.358 0)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 228.6 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3032,8 +3022,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "Same Sky"
-			(at 218.948 78.232 0)
+		(property "MANUFACTURER" "C&K"
+			(at 228.6 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3044,8 +3034,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
-			(at 223.012 78.232 0)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "5.0 mm"
+			(at 228.6 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3056,8 +3046,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
-			(at 242.316 70.358 0)
+		(property "MPN" "PTS 647 SN50 SMTR2 LFS"
+			(at 228.6 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3068,8 +3058,8 @@
 				(justify bottom)
 			)
 		)
-		(property "PARTREV" "1.01"
-			(at 220.98 78.486 0)
+		(property "PARTREV" "4 Apr 22"
+			(at 228.6 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3080,8 +3070,8 @@
 				(justify bottom)
 			)
 		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
-			(at 242.316 70.358 0)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/PTS%20647%20SN50%20SMTR2%20LFS/C%2526K/view-part/"
+			(at 228.6 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3093,7 +3083,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 242.316 70.358 0)
+			(at 228.6 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3126,7 +3116,7 @@
 		)
 	)
 	(symbol
-		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(lib_id "PTS_647_SN50_SMTR2_LFS:PTS_647_SN50_SMTR2_LFS")
 		(at 123.19 46.99 90)
 		(unit 1)
 		(body_style 1)
@@ -3157,8 +3147,8 @@
 				)
 			)
 		)
-		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
-			(at 136.906 38.608 0)
+		(property "Footprint" "PTS_647_SN50_SMTR2_LFS:SW_PTS_647_SN50_SMTR2_LFS"
+			(at 123.19 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3169,8 +3159,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 136.906 38.608 0)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 123.19 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3181,8 +3171,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
-			(at 136.906 38.608 0)
+		(property "Description" "Tactile Switch SPST-NO Top Actuated Surface Mount"
+			(at 123.19 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3193,8 +3183,8 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 136.906 38.608 0)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 123.19 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3205,8 +3195,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "Same Sky"
-			(at 113.538 46.482 0)
+		(property "MANUFACTURER" "C&K"
+			(at 123.19 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3217,8 +3207,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
-			(at 117.602 46.482 0)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "5.0 mm"
+			(at 123.19 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3229,8 +3219,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
-			(at 136.906 38.608 0)
+		(property "MPN" "PTS 647 SN50 SMTR2 LFS"
+			(at 123.19 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3241,8 +3231,8 @@
 				(justify bottom)
 			)
 		)
-		(property "PARTREV" "1.01"
-			(at 115.57 46.736 0)
+		(property "PARTREV" "4 Apr 22"
+			(at 123.19 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3253,8 +3243,8 @@
 				(justify bottom)
 			)
 		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
-			(at 136.906 38.608 0)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/PTS%20647%20SN50%20SMTR2%20LFS/C%2526K/view-part/"
+			(at 123.19 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3266,7 +3256,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 136.906 38.608 0)
+			(at 123.19 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3299,7 +3289,7 @@
 		)
 	)
 	(symbol
-		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(lib_id "PTS_647_SN50_SMTR2_LFS:PTS_647_SN50_SMTR2_LFS")
 		(at 135.89 46.99 90)
 		(unit 1)
 		(body_style 1)
@@ -3330,8 +3320,8 @@
 				)
 			)
 		)
-		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
-			(at 149.606 38.608 0)
+		(property "Footprint" "PTS_647_SN50_SMTR2_LFS:SW_PTS_647_SN50_SMTR2_LFS"
+			(at 135.89 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3342,8 +3332,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 149.606 38.608 0)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 135.89 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3354,8 +3344,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
-			(at 149.606 38.608 0)
+		(property "Description" "Tactile Switch SPST-NO Top Actuated Surface Mount"
+			(at 135.89 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3366,8 +3356,8 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 149.606 38.608 0)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 135.89 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3378,8 +3368,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "Same Sky"
-			(at 126.238 46.482 0)
+		(property "MANUFACTURER" "C&K"
+			(at 135.89 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3390,8 +3380,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
-			(at 130.302 46.482 0)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "5.0 mm"
+			(at 135.89 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3402,8 +3392,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
-			(at 149.606 38.608 0)
+		(property "MPN" "PTS 647 SN50 SMTR2 LFS"
+			(at 135.89 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3414,8 +3404,8 @@
 				(justify bottom)
 			)
 		)
-		(property "PARTREV" "1.01"
-			(at 128.27 46.736 0)
+		(property "PARTREV" "4 Apr 22"
+			(at 135.89 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3426,8 +3416,8 @@
 				(justify bottom)
 			)
 		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
-			(at 149.606 38.608 0)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/PTS%20647%20SN50%20SMTR2%20LFS/C%2526K/view-part/"
+			(at 135.89 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3439,7 +3429,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 149.606 38.608 0)
+			(at 135.89 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3472,7 +3462,7 @@
 		)
 	)
 	(symbol
-		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(lib_id "PTS_647_SN50_SMTR2_LFS:PTS_647_SN50_SMTR2_LFS")
 		(at 97.79 80.01 90)
 		(unit 1)
 		(body_style 1)
@@ -3503,8 +3493,8 @@
 				)
 			)
 		)
-		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
-			(at 111.506 71.628 0)
+		(property "Footprint" "PTS_647_SN50_SMTR2_LFS:SW_PTS_647_SN50_SMTR2_LFS"
+			(at 97.79 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3515,8 +3505,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 111.506 71.628 0)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 97.79 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3527,8 +3517,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
-			(at 111.506 71.628 0)
+		(property "Description" "Tactile Switch SPST-NO Top Actuated Surface Mount"
+			(at 97.79 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3539,8 +3529,8 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 111.506 71.628 0)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 97.79 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3551,8 +3541,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "Same Sky"
-			(at 88.138 79.502 0)
+		(property "MANUFACTURER" "C&K"
+			(at 97.79 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3563,8 +3553,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
-			(at 92.202 79.502 0)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "5.0 mm"
+			(at 97.79 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3575,8 +3565,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
-			(at 111.506 71.628 0)
+		(property "MPN" "PTS 647 SN50 SMTR2 LFS"
+			(at 97.79 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3587,8 +3577,8 @@
 				(justify bottom)
 			)
 		)
-		(property "PARTREV" "1.01"
-			(at 90.17 79.756 0)
+		(property "PARTREV" "4 Apr 22"
+			(at 97.79 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3599,8 +3589,8 @@
 				(justify bottom)
 			)
 		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
-			(at 111.506 71.628 0)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/PTS%20647%20SN50%20SMTR2%20LFS/C%2526K/view-part/"
+			(at 97.79 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3612,7 +3602,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 111.506 71.628 0)
+			(at 97.79 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3645,7 +3635,7 @@
 		)
 	)
 	(symbol
-		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(lib_id "PTS_647_SN50_SMTR2_LFS:PTS_647_SN50_SMTR2_LFS")
 		(at 215.9 48.26 90)
 		(unit 1)
 		(body_style 1)
@@ -3676,8 +3666,8 @@
 				)
 			)
 		)
-		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
-			(at 229.616 39.878 0)
+		(property "Footprint" "PTS_647_SN50_SMTR2_LFS:SW_PTS_647_SN50_SMTR2_LFS"
+			(at 215.9 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3688,8 +3678,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 229.616 39.878 0)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 215.9 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3700,8 +3690,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
-			(at 229.616 39.878 0)
+		(property "Description" "Tactile Switch SPST-NO Top Actuated Surface Mount"
+			(at 215.9 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3712,8 +3702,8 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 229.616 39.878 0)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 215.9 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3724,8 +3714,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "Same Sky"
-			(at 206.248 47.752 0)
+		(property "MANUFACTURER" "C&K"
+			(at 215.9 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3736,8 +3726,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
-			(at 210.312 47.752 0)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "5.0 mm"
+			(at 215.9 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3748,8 +3738,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
-			(at 229.616 39.878 0)
+		(property "MPN" "PTS 647 SN50 SMTR2 LFS"
+			(at 215.9 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3760,8 +3750,8 @@
 				(justify bottom)
 			)
 		)
-		(property "PARTREV" "1.01"
-			(at 208.28 48.006 0)
+		(property "PARTREV" "4 Apr 22"
+			(at 215.9 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3772,8 +3762,8 @@
 				(justify bottom)
 			)
 		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
-			(at 229.616 39.878 0)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/PTS%20647%20SN50%20SMTR2%20LFS/C%2526K/view-part/"
+			(at 215.9 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3785,7 +3775,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 229.616 39.878 0)
+			(at 215.9 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3895,7 +3885,7 @@
 		)
 	)
 	(symbol
-		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(lib_id "PTS_647_SN50_SMTR2_LFS:PTS_647_SN50_SMTR2_LFS")
 		(at 123.19 80.01 90)
 		(unit 1)
 		(body_style 1)
@@ -3926,8 +3916,8 @@
 				)
 			)
 		)
-		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
-			(at 136.906 71.628 0)
+		(property "Footprint" "PTS_647_SN50_SMTR2_LFS:SW_PTS_647_SN50_SMTR2_LFS"
+			(at 123.19 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3938,8 +3928,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 136.906 71.628 0)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 123.19 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3950,8 +3940,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
-			(at 136.906 71.628 0)
+		(property "Description" "Tactile Switch SPST-NO Top Actuated Surface Mount"
+			(at 123.19 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3962,8 +3952,8 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 136.906 71.628 0)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 123.19 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3974,8 +3964,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "Same Sky"
-			(at 113.538 79.502 0)
+		(property "MANUFACTURER" "C&K"
+			(at 123.19 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3986,8 +3976,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
-			(at 117.602 79.502 0)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "5.0 mm"
+			(at 123.19 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3998,8 +3988,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
-			(at 136.906 71.628 0)
+		(property "MPN" "PTS 647 SN50 SMTR2 LFS"
+			(at 123.19 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4010,8 +4000,8 @@
 				(justify bottom)
 			)
 		)
-		(property "PARTREV" "1.01"
-			(at 115.57 79.756 0)
+		(property "PARTREV" "4 Apr 22"
+			(at 123.19 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4022,8 +4012,8 @@
 				(justify bottom)
 			)
 		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
-			(at 136.906 71.628 0)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/PTS%20647%20SN50%20SMTR2%20LFS/C%2526K/view-part/"
+			(at 123.19 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4035,7 +4025,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 136.906 71.628 0)
+			(at 123.19 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4068,7 +4058,7 @@
 		)
 	)
 	(symbol
-		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(lib_id "PTS_647_SN50_SMTR2_LFS:PTS_647_SN50_SMTR2_LFS")
 		(at 123.19 110.49 90)
 		(unit 1)
 		(body_style 1)
@@ -4099,8 +4089,8 @@
 				)
 			)
 		)
-		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
-			(at 136.906 102.108 0)
+		(property "Footprint" "PTS_647_SN50_SMTR2_LFS:SW_PTS_647_SN50_SMTR2_LFS"
+			(at 123.19 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4111,8 +4101,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 136.906 102.108 0)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 123.19 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4123,8 +4113,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
-			(at 136.906 102.108 0)
+		(property "Description" "Tactile Switch SPST-NO Top Actuated Surface Mount"
+			(at 123.19 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4135,8 +4125,8 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 136.906 102.108 0)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 123.19 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4147,8 +4137,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "Same Sky"
-			(at 113.538 109.982 0)
+		(property "MANUFACTURER" "C&K"
+			(at 123.19 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4159,8 +4149,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
-			(at 117.602 109.982 0)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "5.0 mm"
+			(at 123.19 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4171,8 +4161,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
-			(at 136.906 102.108 0)
+		(property "MPN" "PTS 647 SN50 SMTR2 LFS"
+			(at 123.19 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4183,8 +4173,8 @@
 				(justify bottom)
 			)
 		)
-		(property "PARTREV" "1.01"
-			(at 115.57 110.236 0)
+		(property "PARTREV" "4 Apr 22"
+			(at 123.19 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4195,8 +4185,8 @@
 				(justify bottom)
 			)
 		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
-			(at 136.906 102.108 0)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/PTS%20647%20SN50%20SMTR2%20LFS/C%2526K/view-part/"
+			(at 123.19 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4208,7 +4198,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 136.906 102.108 0)
+			(at 123.19 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4241,7 +4231,7 @@
 		)
 	)
 	(symbol
-		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(lib_id "PTS_647_SN50_SMTR2_LFS:PTS_647_SN50_SMTR2_LFS")
 		(at 135.89 80.01 90)
 		(unit 1)
 		(body_style 1)
@@ -4272,8 +4262,8 @@
 				)
 			)
 		)
-		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
-			(at 149.606 71.628 0)
+		(property "Footprint" "PTS_647_SN50_SMTR2_LFS:SW_PTS_647_SN50_SMTR2_LFS"
+			(at 135.89 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4284,8 +4274,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 149.606 71.628 0)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 135.89 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4296,8 +4286,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
-			(at 149.606 71.628 0)
+		(property "Description" "Tactile Switch SPST-NO Top Actuated Surface Mount"
+			(at 135.89 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4308,8 +4298,8 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 149.606 71.628 0)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 135.89 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4320,8 +4310,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "Same Sky"
-			(at 126.238 79.502 0)
+		(property "MANUFACTURER" "C&K"
+			(at 135.89 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4332,8 +4322,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
-			(at 130.302 79.502 0)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "5.0 mm"
+			(at 135.89 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4344,8 +4334,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
-			(at 149.606 71.628 0)
+		(property "MPN" "PTS 647 SN50 SMTR2 LFS"
+			(at 135.89 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4356,8 +4346,8 @@
 				(justify bottom)
 			)
 		)
-		(property "PARTREV" "1.01"
-			(at 128.27 79.756 0)
+		(property "PARTREV" "4 Apr 22"
+			(at 135.89 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4368,8 +4358,8 @@
 				(justify bottom)
 			)
 		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
-			(at 149.606 71.628 0)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/PTS%20647%20SN50%20SMTR2%20LFS/C%2526K/view-part/"
+			(at 135.89 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4381,7 +4371,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 149.606 71.628 0)
+			(at 135.89 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4491,129 +4481,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x16_Pin")
-		(at 30.48 165.1 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "73b56a6e-c2c9-4dfb-8436-c7645f358f6b")
-		(property "Reference" "J302"
-			(at 31.115 142.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x16_Pin"
-			(at 31.115 144.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x16_P2.54mm_Vertical_SMD_Pin1Left"
-			(at 30.48 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 30.48 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x16, script generated"
-			(at 30.48 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "8"
-			(uuid "234205e3-8274-48c3-a3d3-4fbd4472c520")
-		)
-		(pin "9"
-			(uuid "df146164-2ace-45bc-9d84-e0f141942270")
-		)
-		(pin "10"
-			(uuid "4340a061-13b2-49f5-8f3a-473e1d4b7d13")
-		)
-		(pin "14"
-			(uuid "2f30c023-9988-4ebd-ba5d-2129421f5558")
-		)
-		(pin "15"
-			(uuid "8c4af852-7c80-479f-a038-6548dc078ef9")
-		)
-		(pin "7"
-			(uuid "87bb333a-a733-43f0-8c8c-3986d8377d0d")
-		)
-		(pin "6"
-			(uuid "ef2aa1fa-08d1-4982-bcf9-26b0bcaf1b36")
-		)
-		(pin "5"
-			(uuid "ad181009-3d12-4fa1-8626-b1b8e7f60b71")
-		)
-		(pin "4"
-			(uuid "1da52271-eb9b-4677-b688-bd7ae73a5d70")
-		)
-		(pin "3"
-			(uuid "a40d0658-6519-4c5e-b496-80a99b114a1f")
-		)
-		(pin "2"
-			(uuid "c39ebc73-020d-4e67-b550-18bb91f1a9ff")
-		)
-		(pin "11"
-			(uuid "fd5e01b7-6d70-4002-80bc-2b60f183a443")
-		)
-		(pin "12"
-			(uuid "7db98fbe-5c51-43b3-8cdd-cbcbc4f1361d")
-		)
-		(pin "13"
-			(uuid "36157218-ffe1-4b11-aa1b-1e77f5367db8")
-		)
-		(pin "1"
-			(uuid "d8b94564-5f74-47b6-bcd7-41f81054298b")
-		)
-		(pin "16"
-			(uuid "c9549266-283c-4883-94d8-5d6a505106b6")
-		)
-		(instances
-			(project "edugen_V1"
-				(path "/22bced49-899b-4f83-96f4-80c21de1b8fb"
-					(reference "J302")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(lib_id "PTS_647_SN50_SMTR2_LFS:PTS_647_SN50_SMTR2_LFS")
 		(at 135.89 110.49 90)
 		(unit 1)
 		(body_style 1)
@@ -4644,8 +4512,8 @@
 				)
 			)
 		)
-		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
-			(at 149.606 102.108 0)
+		(property "Footprint" "PTS_647_SN50_SMTR2_LFS:SW_PTS_647_SN50_SMTR2_LFS"
+			(at 135.89 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4656,8 +4524,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 149.606 102.108 0)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 135.89 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4668,8 +4536,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
-			(at 149.606 102.108 0)
+		(property "Description" "Tactile Switch SPST-NO Top Actuated Surface Mount"
+			(at 135.89 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4680,8 +4548,8 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 149.606 102.108 0)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 135.89 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4692,8 +4560,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "Same Sky"
-			(at 126.238 109.982 0)
+		(property "MANUFACTURER" "C&K"
+			(at 135.89 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4704,8 +4572,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
-			(at 130.302 109.982 0)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "5.0 mm"
+			(at 135.89 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4716,8 +4584,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
-			(at 149.606 102.108 0)
+		(property "MPN" "PTS 647 SN50 SMTR2 LFS"
+			(at 135.89 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4728,8 +4596,8 @@
 				(justify bottom)
 			)
 		)
-		(property "PARTREV" "1.01"
-			(at 128.27 110.236 0)
+		(property "PARTREV" "4 Apr 22"
+			(at 135.89 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4740,8 +4608,8 @@
 				(justify bottom)
 			)
 		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
-			(at 149.606 102.108 0)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/PTS%20647%20SN50%20SMTR2%20LFS/C%2526K/view-part/"
+			(at 135.89 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4753,7 +4621,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 149.606 102.108 0)
+			(at 135.89 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4786,7 +4654,7 @@
 		)
 	)
 	(symbol
-		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(lib_id "PTS_647_SN50_SMTR2_LFS:PTS_647_SN50_SMTR2_LFS")
 		(at 190.5 48.26 90)
 		(unit 1)
 		(body_style 1)
@@ -4817,8 +4685,8 @@
 				)
 			)
 		)
-		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
-			(at 204.216 39.878 0)
+		(property "Footprint" "PTS_647_SN50_SMTR2_LFS:SW_PTS_647_SN50_SMTR2_LFS"
+			(at 190.5 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4829,8 +4697,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 204.216 39.878 0)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 190.5 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4841,8 +4709,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
-			(at 204.216 39.878 0)
+		(property "Description" "Tactile Switch SPST-NO Top Actuated Surface Mount"
+			(at 190.5 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4853,8 +4721,8 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 204.216 39.878 0)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 190.5 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4865,8 +4733,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "Same Sky"
-			(at 180.848 47.752 0)
+		(property "MANUFACTURER" "C&K"
+			(at 190.5 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4877,8 +4745,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
-			(at 184.912 47.752 0)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "5.0 mm"
+			(at 190.5 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4889,8 +4757,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
-			(at 204.216 39.878 0)
+		(property "MPN" "PTS 647 SN50 SMTR2 LFS"
+			(at 190.5 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4901,8 +4769,8 @@
 				(justify bottom)
 			)
 		)
-		(property "PARTREV" "1.01"
-			(at 182.88 48.006 0)
+		(property "PARTREV" "4 Apr 22"
+			(at 190.5 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4913,8 +4781,8 @@
 				(justify bottom)
 			)
 		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
-			(at 204.216 39.878 0)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/PTS%20647%20SN50%20SMTR2%20LFS/C%2526K/view-part/"
+			(at 190.5 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4926,7 +4794,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 204.216 39.878 0)
+			(at 190.5 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4959,7 +4827,7 @@
 		)
 	)
 	(symbol
-		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(lib_id "PTS_647_SN50_SMTR2_LFS:PTS_647_SN50_SMTR2_LFS")
 		(at 110.49 80.01 90)
 		(unit 1)
 		(body_style 1)
@@ -4990,8 +4858,8 @@
 				)
 			)
 		)
-		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
-			(at 124.206 71.628 0)
+		(property "Footprint" "PTS_647_SN50_SMTR2_LFS:SW_PTS_647_SN50_SMTR2_LFS"
+			(at 110.49 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5002,8 +4870,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 124.206 71.628 0)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 110.49 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5014,8 +4882,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
-			(at 124.206 71.628 0)
+		(property "Description" "Tactile Switch SPST-NO Top Actuated Surface Mount"
+			(at 110.49 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5026,8 +4894,8 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 124.206 71.628 0)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 110.49 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5038,8 +4906,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "Same Sky"
-			(at 100.838 79.502 0)
+		(property "MANUFACTURER" "C&K"
+			(at 110.49 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5050,8 +4918,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
-			(at 104.902 79.502 0)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "5.0 mm"
+			(at 110.49 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5062,8 +4930,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
-			(at 124.206 71.628 0)
+		(property "MPN" "PTS 647 SN50 SMTR2 LFS"
+			(at 110.49 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5074,8 +4942,8 @@
 				(justify bottom)
 			)
 		)
-		(property "PARTREV" "1.01"
-			(at 102.87 79.756 0)
+		(property "PARTREV" "4 Apr 22"
+			(at 110.49 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5086,8 +4954,8 @@
 				(justify bottom)
 			)
 		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
-			(at 124.206 71.628 0)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/PTS%20647%20SN50%20SMTR2%20LFS/C%2526K/view-part/"
+			(at 110.49 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5099,7 +4967,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 124.206 71.628 0)
+			(at 110.49 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5132,7 +5000,7 @@
 		)
 	)
 	(symbol
-		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(lib_id "PTS_647_SN50_SMTR2_LFS:PTS_647_SN50_SMTR2_LFS")
 		(at 97.79 110.49 90)
 		(unit 1)
 		(body_style 1)
@@ -5163,8 +5031,8 @@
 				)
 			)
 		)
-		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
-			(at 111.506 102.108 0)
+		(property "Footprint" "PTS_647_SN50_SMTR2_LFS:SW_PTS_647_SN50_SMTR2_LFS"
+			(at 97.79 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5175,8 +5043,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 111.506 102.108 0)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 97.79 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5187,8 +5055,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
-			(at 111.506 102.108 0)
+		(property "Description" "Tactile Switch SPST-NO Top Actuated Surface Mount"
+			(at 97.79 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5199,8 +5067,8 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 111.506 102.108 0)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 97.79 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5211,8 +5079,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "Same Sky"
-			(at 88.138 109.982 0)
+		(property "MANUFACTURER" "C&K"
+			(at 97.79 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5223,8 +5091,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
-			(at 92.202 109.982 0)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "5.0 mm"
+			(at 97.79 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5235,8 +5103,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
-			(at 111.506 102.108 0)
+		(property "MPN" "PTS 647 SN50 SMTR2 LFS"
+			(at 97.79 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5247,8 +5115,8 @@
 				(justify bottom)
 			)
 		)
-		(property "PARTREV" "1.01"
-			(at 90.17 110.236 0)
+		(property "PARTREV" "4 Apr 22"
+			(at 97.79 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5259,8 +5127,8 @@
 				(justify bottom)
 			)
 		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
-			(at 111.506 102.108 0)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/PTS%20647%20SN50%20SMTR2%20LFS/C%2526K/view-part/"
+			(at 97.79 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5272,7 +5140,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 111.506 102.108 0)
+			(at 97.79 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5305,7 +5173,7 @@
 		)
 	)
 	(symbol
-		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(lib_id "PTS_647_SN50_SMTR2_LFS:PTS_647_SN50_SMTR2_LFS")
 		(at 203.2 78.74 90)
 		(unit 1)
 		(body_style 1)
@@ -5336,8 +5204,8 @@
 				)
 			)
 		)
-		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
-			(at 216.916 70.358 0)
+		(property "Footprint" "PTS_647_SN50_SMTR2_LFS:SW_PTS_647_SN50_SMTR2_LFS"
+			(at 203.2 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5348,8 +5216,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 216.916 70.358 0)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 203.2 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5360,8 +5228,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
-			(at 216.916 70.358 0)
+		(property "Description" "Tactile Switch SPST-NO Top Actuated Surface Mount"
+			(at 203.2 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5372,8 +5240,8 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 216.916 70.358 0)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 203.2 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5384,8 +5252,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "Same Sky"
-			(at 193.548 78.232 0)
+		(property "MANUFACTURER" "C&K"
+			(at 203.2 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5396,8 +5264,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
-			(at 197.612 78.232 0)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "5.0 mm"
+			(at 203.2 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5408,8 +5276,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
-			(at 216.916 70.358 0)
+		(property "MPN" "PTS 647 SN50 SMTR2 LFS"
+			(at 203.2 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5420,8 +5288,8 @@
 				(justify bottom)
 			)
 		)
-		(property "PARTREV" "1.01"
-			(at 195.58 78.486 0)
+		(property "PARTREV" "4 Apr 22"
+			(at 203.2 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5432,8 +5300,8 @@
 				(justify bottom)
 			)
 		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
-			(at 216.916 70.358 0)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/PTS%20647%20SN50%20SMTR2%20LFS/C%2526K/view-part/"
+			(at 203.2 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5445,7 +5313,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 216.916 70.358 0)
+			(at 203.2 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5478,7 +5346,7 @@
 		)
 	)
 	(symbol
-		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(lib_id "PTS_647_SN50_SMTR2_LFS:PTS_647_SN50_SMTR2_LFS")
 		(at 215.9 78.74 90)
 		(unit 1)
 		(body_style 1)
@@ -5509,8 +5377,8 @@
 				)
 			)
 		)
-		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
-			(at 229.616 70.358 0)
+		(property "Footprint" "PTS_647_SN50_SMTR2_LFS:SW_PTS_647_SN50_SMTR2_LFS"
+			(at 215.9 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5521,8 +5389,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 229.616 70.358 0)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 215.9 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5533,8 +5401,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
-			(at 229.616 70.358 0)
+		(property "Description" "Tactile Switch SPST-NO Top Actuated Surface Mount"
+			(at 215.9 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5545,8 +5413,8 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 229.616 70.358 0)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 215.9 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5557,8 +5425,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "Same Sky"
-			(at 206.248 78.232 0)
+		(property "MANUFACTURER" "C&K"
+			(at 215.9 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5569,8 +5437,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
-			(at 210.312 78.232 0)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "5.0 mm"
+			(at 215.9 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5581,8 +5449,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
-			(at 229.616 70.358 0)
+		(property "MPN" "PTS 647 SN50 SMTR2 LFS"
+			(at 215.9 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5593,8 +5461,8 @@
 				(justify bottom)
 			)
 		)
-		(property "PARTREV" "1.01"
-			(at 208.28 78.486 0)
+		(property "PARTREV" "4 Apr 22"
+			(at 215.9 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5605,8 +5473,8 @@
 				(justify bottom)
 			)
 		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
-			(at 229.616 70.358 0)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/PTS%20647%20SN50%20SMTR2%20LFS/C%2526K/view-part/"
+			(at 215.9 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5618,7 +5486,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 229.616 70.358 0)
+			(at 215.9 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5651,7 +5519,7 @@
 		)
 	)
 	(symbol
-		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(lib_id "PTS_647_SN50_SMTR2_LFS:PTS_647_SN50_SMTR2_LFS")
 		(at 203.2 48.26 90)
 		(unit 1)
 		(body_style 1)
@@ -5682,8 +5550,8 @@
 				)
 			)
 		)
-		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
-			(at 216.916 39.878 0)
+		(property "Footprint" "PTS_647_SN50_SMTR2_LFS:SW_PTS_647_SN50_SMTR2_LFS"
+			(at 203.2 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5694,8 +5562,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 216.916 39.878 0)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 203.2 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5706,8 +5574,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
-			(at 216.916 39.878 0)
+		(property "Description" "Tactile Switch SPST-NO Top Actuated Surface Mount"
+			(at 203.2 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5718,8 +5586,8 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 216.916 39.878 0)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 203.2 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5730,8 +5598,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "Same Sky"
-			(at 193.548 47.752 0)
+		(property "MANUFACTURER" "C&K"
+			(at 203.2 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5742,8 +5610,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
-			(at 197.612 47.752 0)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "5.0 mm"
+			(at 203.2 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5754,8 +5622,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
-			(at 216.916 39.878 0)
+		(property "MPN" "PTS 647 SN50 SMTR2 LFS"
+			(at 203.2 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5766,8 +5634,8 @@
 				(justify bottom)
 			)
 		)
-		(property "PARTREV" "1.01"
-			(at 195.58 48.006 0)
+		(property "PARTREV" "4 Apr 22"
+			(at 203.2 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5778,8 +5646,8 @@
 				(justify bottom)
 			)
 		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
-			(at 216.916 39.878 0)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/PTS%20647%20SN50%20SMTR2%20LFS/C%2526K/view-part/"
+			(at 203.2 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5791,7 +5659,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 216.916 39.878 0)
+			(at 203.2 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5824,7 +5692,7 @@
 		)
 	)
 	(symbol
-		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(lib_id "PTS_647_SN50_SMTR2_LFS:PTS_647_SN50_SMTR2_LFS")
 		(at 97.79 46.99 90)
 		(unit 1)
 		(body_style 1)
@@ -5855,8 +5723,8 @@
 				)
 			)
 		)
-		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
-			(at 111.506 38.608 0)
+		(property "Footprint" "PTS_647_SN50_SMTR2_LFS:SW_PTS_647_SN50_SMTR2_LFS"
+			(at 97.79 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5867,8 +5735,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 111.506 38.608 0)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 97.79 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5879,8 +5747,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
-			(at 111.506 38.608 0)
+		(property "Description" "Tactile Switch SPST-NO Top Actuated Surface Mount"
+			(at 97.79 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5891,8 +5759,8 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 111.506 38.608 0)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 97.79 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5903,8 +5771,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "Same Sky"
-			(at 88.138 46.482 0)
+		(property "MANUFACTURER" "C&K"
+			(at 97.79 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5915,8 +5783,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
-			(at 92.202 46.482 0)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "5.0 mm"
+			(at 97.79 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5927,8 +5795,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
-			(at 111.506 38.608 0)
+		(property "MPN" "PTS 647 SN50 SMTR2 LFS"
+			(at 97.79 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5939,8 +5807,8 @@
 				(justify bottom)
 			)
 		)
-		(property "PARTREV" "1.01"
-			(at 90.17 46.736 0)
+		(property "PARTREV" "4 Apr 22"
+			(at 97.79 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5951,8 +5819,8 @@
 				(justify bottom)
 			)
 		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
-			(at 111.506 38.608 0)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/PTS%20647%20SN50%20SMTR2%20LFS/C%2526K/view-part/"
+			(at 97.79 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5964,7 +5832,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 111.506 38.608 0)
+			(at 97.79 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6074,7 +5942,7 @@
 		)
 	)
 	(symbol
-		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(lib_id "PTS_647_SN50_SMTR2_LFS:PTS_647_SN50_SMTR2_LFS")
 		(at 190.5 78.74 90)
 		(unit 1)
 		(body_style 1)
@@ -6105,8 +5973,8 @@
 				)
 			)
 		)
-		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
-			(at 204.216 70.358 0)
+		(property "Footprint" "PTS_647_SN50_SMTR2_LFS:SW_PTS_647_SN50_SMTR2_LFS"
+			(at 190.5 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6117,8 +5985,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 204.216 70.358 0)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 190.5 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6129,8 +5997,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
-			(at 204.216 70.358 0)
+		(property "Description" "Tactile Switch SPST-NO Top Actuated Surface Mount"
+			(at 190.5 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6141,8 +6009,8 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 204.216 70.358 0)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 190.5 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6153,8 +6021,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "Same Sky"
-			(at 180.848 78.232 0)
+		(property "MANUFACTURER" "C&K"
+			(at 190.5 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6165,8 +6033,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
-			(at 184.912 78.232 0)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "5.0 mm"
+			(at 190.5 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6177,8 +6045,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
-			(at 204.216 70.358 0)
+		(property "MPN" "PTS 647 SN50 SMTR2 LFS"
+			(at 190.5 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6189,8 +6057,8 @@
 				(justify bottom)
 			)
 		)
-		(property "PARTREV" "1.01"
-			(at 182.88 78.486 0)
+		(property "PARTREV" "4 Apr 22"
+			(at 190.5 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6201,8 +6069,8 @@
 				(justify bottom)
 			)
 		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
-			(at 204.216 70.358 0)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/PTS%20647%20SN50%20SMTR2%20LFS/C%2526K/view-part/"
+			(at 190.5 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6214,7 +6082,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 204.216 70.358 0)
+			(at 190.5 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6324,7 +6192,7 @@
 		)
 	)
 	(symbol
-		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(lib_id "PTS_647_SN50_SMTR2_LFS:PTS_647_SN50_SMTR2_LFS")
 		(at 110.49 46.99 90)
 		(unit 1)
 		(body_style 1)
@@ -6355,8 +6223,8 @@
 				)
 			)
 		)
-		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
-			(at 124.206 38.608 0)
+		(property "Footprint" "PTS_647_SN50_SMTR2_LFS:SW_PTS_647_SN50_SMTR2_LFS"
+			(at 110.49 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6367,8 +6235,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 124.206 38.608 0)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 110.49 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6379,8 +6247,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
-			(at 124.206 38.608 0)
+		(property "Description" "Tactile Switch SPST-NO Top Actuated Surface Mount"
+			(at 110.49 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6391,8 +6259,8 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 124.206 38.608 0)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 110.49 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6403,8 +6271,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "Same Sky"
-			(at 100.838 46.482 0)
+		(property "MANUFACTURER" "C&K"
+			(at 110.49 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6415,8 +6283,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
-			(at 104.902 46.482 0)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "5.0 mm"
+			(at 110.49 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6427,8 +6295,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
-			(at 124.206 38.608 0)
+		(property "MPN" "PTS 647 SN50 SMTR2 LFS"
+			(at 110.49 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6439,8 +6307,8 @@
 				(justify bottom)
 			)
 		)
-		(property "PARTREV" "1.01"
-			(at 102.87 46.736 0)
+		(property "PARTREV" "4 Apr 22"
+			(at 110.49 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6451,8 +6319,8 @@
 				(justify bottom)
 			)
 		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
-			(at 124.206 38.608 0)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/PTS%20647%20SN50%20SMTR2%20LFS/C%2526K/view-part/"
+			(at 110.49 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6464,7 +6332,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 124.206 38.608 0)
+			(at 110.49 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6497,7 +6365,7 @@
 		)
 	)
 	(symbol
-		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(lib_id "PTS_647_SN50_SMTR2_LFS:PTS_647_SN50_SMTR2_LFS")
 		(at 228.6 48.26 90)
 		(unit 1)
 		(body_style 1)
@@ -6528,8 +6396,8 @@
 				)
 			)
 		)
-		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
-			(at 242.316 39.878 0)
+		(property "Footprint" "PTS_647_SN50_SMTR2_LFS:SW_PTS_647_SN50_SMTR2_LFS"
+			(at 228.6 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6540,8 +6408,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 242.316 39.878 0)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 228.6 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6552,8 +6420,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
-			(at 242.316 39.878 0)
+		(property "Description" "Tactile Switch SPST-NO Top Actuated Surface Mount"
+			(at 228.6 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6564,8 +6432,8 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 242.316 39.878 0)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 228.6 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6576,8 +6444,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "Same Sky"
-			(at 218.948 47.752 0)
+		(property "MANUFACTURER" "C&K"
+			(at 228.6 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6588,8 +6456,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
-			(at 223.012 47.752 0)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "5.0 mm"
+			(at 228.6 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6600,8 +6468,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
-			(at 242.316 39.878 0)
+		(property "MPN" "PTS 647 SN50 SMTR2 LFS"
+			(at 228.6 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6612,8 +6480,8 @@
 				(justify bottom)
 			)
 		)
-		(property "PARTREV" "1.01"
-			(at 220.98 48.006 0)
+		(property "PARTREV" "4 Apr 22"
+			(at 228.6 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6624,8 +6492,8 @@
 				(justify bottom)
 			)
 		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
-			(at 242.316 39.878 0)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/PTS%20647%20SN50%20SMTR2%20LFS/C%2526K/view-part/"
+			(at 228.6 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6637,7 +6505,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 242.316 39.878 0)
+			(at 228.6 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6670,7 +6538,7 @@
 		)
 	)
 	(symbol
-		(lib_id "TS16-1212-75-BK-260-SMT-TR:TS16-1212-75-BK-260-SMT-TR")
+		(lib_id "PTS_647_SN50_SMTR2_LFS:PTS_647_SN50_SMTR2_LFS")
 		(at 110.49 110.49 90)
 		(unit 1)
 		(body_style 1)
@@ -6701,8 +6569,8 @@
 				)
 			)
 		)
-		(property "Footprint" "TS16-1212-75-BK-260-SMT-TR:SW_TS16-1212-75-BK-260-SMT-TR"
-			(at 124.206 102.108 0)
+		(property "Footprint" "PTS_647_SN50_SMTR2_LFS:SW_PTS_647_SN50_SMTR2_LFS"
+			(at 110.49 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6713,8 +6581,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 124.206 102.108 0)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 110.49 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6725,8 +6593,8 @@
 				(justify bottom)
 			)
 		)
-		(property "Description" "12 x 12 mm, 7.5 mm Actuactor Height, 260gf, Black, Surface Mount, TR, SPST, Tactile Switch"
-			(at 124.206 102.108 0)
+		(property "Description" "Tactile Switch SPST-NO Top Actuated Surface Mount"
+			(at 110.49 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6737,8 +6605,8 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TS16-1212-75-BK-260-SMT-TR_CUI_Devices.pdf"
-			(at 124.206 102.108 0)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/PTS_647_SN50_SMTR2_LFS_C&K.pdf"
+			(at 110.49 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6749,8 +6617,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "Same Sky"
-			(at 100.838 109.982 0)
+		(property "MANUFACTURER" "C&K"
+			(at 110.49 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6761,8 +6629,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "7.7 mm"
-			(at 104.902 109.982 0)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "5.0 mm"
+			(at 110.49 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6773,8 +6641,8 @@
 				(justify bottom)
 			)
 		)
-		(property "MPN" "TS16-1212-75-BK-260-SMT-TR"
-			(at 124.206 102.108 0)
+		(property "MPN" "PTS 647 SN50 SMTR2 LFS"
+			(at 110.49 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6785,8 +6653,8 @@
 				(justify bottom)
 			)
 		)
-		(property "PARTREV" "1.01"
-			(at 102.87 110.236 0)
+		(property "PARTREV" "4 Apr 22"
+			(at 110.49 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6797,8 +6665,8 @@
 				(justify bottom)
 			)
 		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/TS16-1212-75-BK-260-SMT-TR/Same+Sky/view-part/"
-			(at 124.206 102.108 0)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/PTS%20647%20SN50%20SMTR2%20LFS/C%2526K/view-part/"
+			(at 110.49 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6810,7 +6678,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 124.206 102.108 0)
+			(at 110.49 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

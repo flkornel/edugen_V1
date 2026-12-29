@@ -3986,6 +3986,26 @@
 	)
 	(wire
 		(pts
+			(xy 168.91 113.03) (xy 195.58 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c60bf63-5e7c-46e2-9a02-697aae2cd139")
+	)
+	(wire
+		(pts
+			(xy 161.29 113.03) (xy 161.29 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c7c1c85-c6d5-49e0-b621-bcde9fba5613")
+	)
+	(wire
+		(pts
 			(xy 85.09 171.45) (xy 85.09 172.72)
 		)
 		(stroke
@@ -4143,6 +4163,16 @@
 			(type default)
 		)
 		(uuid "472ea43d-016b-4d64-af3f-18414057f9c0")
+	)
+	(wire
+		(pts
+			(xy 163.83 113.03) (xy 161.29 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a86df33-ffe5-4395-840e-057b3a18ac48")
 	)
 	(wire
 		(pts
@@ -6949,6 +6979,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 161.29 120.65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6edd5072-d0f6-443d-9e0b-5897b7105096")
+		(property "Reference" "#PWR0128"
+			(at 161.29 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 161.29 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 161.29 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 161.29 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "17a6751f-8dc2-424e-9faa-c643baf44a91")
+		)
+		(instances
+			(project "edugen_V1"
+				(path "/c15e5304-89d0-41ae-8ccf-b16b55f9f592"
+					(reference "#PWR0128")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 87.63 107.95 0)
 		(unit 1)
@@ -7526,10 +7635,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "8d34179a-8155-4f43-8661-cc860f4fd420")
 		(property "Reference" "C102"
-			(at 153.67 109.2199 0)
+			(at 145.288 107.696 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7540,7 +7648,7 @@
 			)
 		)
 		(property "Value" "10u"
-			(at 153.67 111.7599 0)
+			(at 145.288 110.236 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9207,7 +9315,7 @@
 		(dnp no)
 		(uuid "d13e4873-3d9b-47e8-9889-73ecc4d9b6b3")
 		(property "Reference" "R102"
-			(at 175.26 115.824 90)
+			(at 175.26 119.888 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9217,7 +9325,7 @@
 			)
 		)
 		(property "Value" "12k"
-			(at 175.26 113.792 90)
+			(at 175.26 116.332 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9511,6 +9619,85 @@
 			(project "edugen_V1"
 				(path "/c15e5304-89d0-41ae-8ccf-b16b55f9f592"
 					(reference "#PWR0114")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 166.37 113.03 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dcb8f05e-39e2-4d24-b8f3-cce7c6471e5c")
+		(property "Reference" "C101"
+			(at 166.37 110.236 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1u"
+			(at 166.37 116.078 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 166.37 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 166.37 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 176.53 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ced3457d-388c-4e1f-ba7a-d38a09cdcde6")
+		)
+		(pin "2"
+			(uuid "6add3c2a-8dfd-4820-8578-c64fe527e5a7")
+		)
+		(instances
+			(project "edugen_V1"
+				(path "/c15e5304-89d0-41ae-8ccf-b16b55f9f592"
+					(reference "C101")
 					(unit 1)
 				)
 			)

@@ -3034,7 +3034,7 @@
 			)
 		)
 	)
-	(global_label "MCU_PB5_SCK"
+	(global_label "MCU_PB4_SCK"
 		(shape input)
 		(at 46.99 142.24 180)
 		(fields_autoplaced yes)

@@ -13,4 +13,6 @@
 	(lib (name "510CCA25M0000AAG") (type "KiCad") (uri "${KIPRJMOD}/external footprints/510CCA25M0000AAG/510CCA25M0000AAG.kicad_sym") (options "") (descr ""))
 	(lib (name "LM78L05ACM") (type "KiCad") (uri "${KIPRJMOD}/external footprints/LM78L05ACM/LM78L05ACM.kicad_sym") (options "") (descr ""))
 	(lib (name "SLW-1277744-3A-N-D") (type "KiCad") (uri "${KIPRJMOD}/external footprints/SLW-1277744-3A-N-D/SLW-1277744-3A-N-D.kicad_sym") (options "") (descr ""))
+	(lib (name "P1_plib") (type "KiCad") (uri "${KIPRJMOD}/custom footprints/P1_plib.kicad_sym") (options "") (descr ""))
+	(lib (name "PTS_647_SN50_SMTR2_LFS") (type "KiCad") (uri "${KIPRJMOD}/external footprints/PTS_647_SN50_SMTR2_LFS/PTS_647_SN50_SMTR2_LFS.kicad_sym") (options "") (descr ""))
 )
