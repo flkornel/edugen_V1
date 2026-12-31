@@ -8081,7 +8081,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "9b862bdf-6c1e-4f94-b0df-aed7cad9805c")
+			(uuid "9b862bdf-6c1e-4f94-b0df-aed7cad9805d")
 		)
 		(instances
 			(project "edugen_V1"
@@ -9047,7 +9047,7 @@
 				)
 			)
 		)
-		(property "Footprint" "731000105:MOLEX_731000105_1"
+		(property "Footprint" "731000105:MOLEX_731000105"
 			(at 368.3 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -9984,7 +9984,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "9b862bdf-6c1e-4f94-b0df-aed7cad9805c")
+			(uuid "9b862bdf-6c1e-4f94-b0df-aed7cad9805e")
 		)
 		(instances
 			(project "edugen_V1"

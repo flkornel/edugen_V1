@@ -1,0 +1,14 @@
+Plotted to '/home/flk/cad/kicad/edugen_V1/HW/gerber/panelized/edugen_V1-F_Cu.gbr'.
+Plotted to '/home/flk/cad/kicad/edugen_V1/HW/gerber/panelized/edugen_V1-In1_Cu.gbr'.
+Plotted to '/home/flk/cad/kicad/edugen_V1/HW/gerber/panelized/edugen_V1-In2_Cu.gbr'.
+Plotted to '/home/flk/cad/kicad/edugen_V1/HW/gerber/panelized/edugen_V1-B_Cu.gbr'.
+Plotted to '/home/flk/cad/kicad/edugen_V1/HW/gerber/panelized/edugen_V1-F_Paste.gbr'.
+Plotted to '/home/flk/cad/kicad/edugen_V1/HW/gerber/panelized/edugen_V1-B_Paste.gbr'.
+Plotted to '/home/flk/cad/kicad/edugen_V1/HW/gerber/panelized/edugen_V1-F_Silkscreen.gbr'.
+Plotted to '/home/flk/cad/kicad/edugen_V1/HW/gerber/panelized/edugen_V1-B_Silkscreen.gbr'.
+Plotted to '/home/flk/cad/kicad/edugen_V1/HW/gerber/panelized/edugen_V1-F_Mask.gbr'.
+Plotted to '/home/flk/cad/kicad/edugen_V1/HW/gerber/panelized/edugen_V1-B_Mask.gbr'.
+Plotted to '/home/flk/cad/kicad/edugen_V1/HW/gerber/panelized/edugen_V1-Edge_Cuts.gbr'.
+Plotted to '/home/flk/cad/kicad/edugen_V1/HW/gerber/panelized/edugen_V1-User_4.gbr'.
+Created Gerber job file '/home/flk/cad/kicad/edugen_V1/HW/gerber/panelized/edugen_V1-job.gbrjob'.
+Info: Done.
